@@ -1,0 +1,11 @@
+{
+  "candidates_screened": 13,
+  "gate_passes": 0,
+  "top_candidate": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_protossm.csv",
+  "top_path": "C:\\Users\\lucia\\Downloads\\BirdClef\\kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1\\submission_protossm.csv",
+  "top_composite": 3.4428466125699035,
+  "top_hard_wins": 1,
+  "top_hard_mean_delta": 0.00425115671800966,
+  "top_weak_mean_delta": 0.037669434580960975,
+  "top_passes_gate": false
+}

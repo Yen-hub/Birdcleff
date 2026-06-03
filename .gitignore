@@ -1,0 +1,54 @@
+# Secrets
+.kaggle/
+.env
+*.env
+
+# Large competition data (download separately)
+data/raw/birdclef-2026.zip
+data/raw/train_audio/
+data/raw/train_soundscapes/
+data/processed/
+
+# Model weights & checkpoints
+outputs/
+models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Experiment tracking
+wandb/
+
+# Large external prediction exports (regenerate from kernels)
+data/external/
+research/_pseudo_sed_output*/
+research/**/wheels/
+
+# Large kernel output CSVs (notebooks, metadata, logs kept)
+kaggle_kernel_*_output*/
+kaggle_kernel_*_output_v*/
+
+# Large report prediction CSVs (gate JSON / summaries kept)
+reports/**/*.csv
+reports/**/pull/
+
+# ONNX data blobs
+*.onnx.data
+
+# Optional: very large kernel output logs (notebooks & CSVs kept)
+# Uncomment if push fails on size:
+# **/*.log

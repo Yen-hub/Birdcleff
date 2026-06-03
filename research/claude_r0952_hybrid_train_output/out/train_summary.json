@@ -1,0 +1,13 @@
+{
+  "target_fold": 1,
+  "best_val_loss": 0.01316327044905241,
+  "labels": 234,
+  "focal_train_rows": 28434,
+  "focal_val_rows": 7115,
+  "pseudo_train_rows": 246,
+  "pseudo_val_rows": 26,
+  "pseudo_loss_weight": 0.15,
+  "freeze_bn": true,
+  "freeze_stem": true,
+  "best_checkpoint": "/kaggle/working/out/g124_like_fold1_pseudo_best.pth"
+}

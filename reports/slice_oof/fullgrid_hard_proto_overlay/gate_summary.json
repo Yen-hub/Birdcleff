@@ -1,0 +1,59 @@
+[
+  {
+    "passes_gate": false,
+    "headline_delta_auc": 0.000104047759418191,
+    "hard_label_wins": 1,
+    "hard_label_losses": 0,
+    "positive_grouped_slices": 40,
+    "negative_grouped_slices": 11,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.9978902953586498,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": 0.0006520905255082976,
+        "candidate": "hard_taxa_proto_overlay/fullgrid_hard_proto_overlay_w055.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.9986244841815681,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": 0.0,
+        "candidate": "hard_taxa_proto_overlay/fullgrid_hard_proto_overlay_w055.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.983650572229972,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": 0.0031723889663861637,
+        "candidate": "hard_taxa_proto_overlay/fullgrid_hard_proto_overlay_w055.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.9899182561307902,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": 0.00790190735694829,
+        "candidate": "hard_taxa_proto_overlay/fullgrid_hard_proto_overlay_w055.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.981221598503074,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": 0.015269981288425494,
+        "candidate": "hard_taxa_proto_overlay/fullgrid_hard_proto_overlay_w055.csv"
+      }
+    ],
+    "candidate": "hard_taxa_proto_overlay/fullgrid_hard_proto_overlay_w055.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\reports\\hard_taxa_proto_overlay\\fullgrid_hard_proto_overlay_w055.csv"
+  }
+]

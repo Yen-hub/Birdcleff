@@ -1,0 +1,13 @@
+{
+  "candidate_macro_auc": 0.8207961108103626,
+  "baseline_macro_auc": 0.9873701325054942,
+  "delta_macro_auc": -0.16657402169513158,
+  "folds": [
+    {
+      "fold": 0,
+      "holdout_rows": 148,
+      "checkpoint": "reports\\pseudo_sed\\training\\fold0\\best.pt"
+    }
+  ],
+  "gate_pass": false
+}

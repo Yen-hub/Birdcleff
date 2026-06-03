@@ -1,0 +1,12 @@
+{
+  "rows": 739,
+  "labels": [
+    "undtin1",
+    "magant1",
+    "517063"
+  ],
+  "weight": 0.4,
+  "anchor": "reports\\proto_sed_anchor_tuning\\best_proto_sed_rank_anchor.csv",
+  "sidecar": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1\\submission_protossm.csv",
+  "out": "reports\\experiment_screen_today\\w040_all3.csv"
+}

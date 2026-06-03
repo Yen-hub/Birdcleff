@@ -1,0 +1,20 @@
+[{"stream_name":"stdout","time":14.909841296,"data":"Available inputs: ['competitions', 'datasets']\n"}
+,{"stream_name":"stderr","time":14.910396119,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":14.91043356,"data":"  File \"/kaggle/src/script.py\", line 162, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":14.910484836,"data":"    main()\n"}
+,{"stream_name":"stderr","time":14.910504795,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n"}
+,{"stream_name":"stderr","time":14.911503475,"data":"    return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":14.911524561,"data":"           ^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":14.911530125,"data":"  File \"/kaggle/src/script.py\", line 128, in main\n"}
+,{"stream_name":"stderr","time":14.911770082,"data":"    data_dir = find_competition_dir()\n"}
+,{"stream_name":"stderr","time":14.911784816,"data":"               ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":14.911790175,"data":"  File \"/kaggle/src/script.py\", line 23, in find_competition_dir\n"}
+,{"stream_name":"stderr","time":14.911928829,"data":"    raise FileNotFoundError(\"Could not find sample_submission.csv under /kaggle/input\")\n"}
+,{"stream_name":"stderr","time":14.911942422,"data":"FileNotFoundError: Could not find sample_submission.csv under /kaggle/input\n"}
+,{"stream_name":"stderr","time":18.970188749,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":18.970227035,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19.332975163,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19.333015527,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":20.242732277,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":22.124424283,"data":"[NbConvertApp] Writing 302650 bytes to __results__.html\n"}
+]

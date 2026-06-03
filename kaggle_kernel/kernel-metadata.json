@@ -1,0 +1,19 @@
+{
+  "id": "luciayen/birdclef-2026-smoke-baseline-submission",
+  "title": "BirdCLEF 2026 Smoke Baseline Submission",
+  "code_file": "submission.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [
+    "luciayen/birdclef2026-smoke-baseline-checkpoint"
+  ],
+  "competition_sources": [
+    "birdclef-2026"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

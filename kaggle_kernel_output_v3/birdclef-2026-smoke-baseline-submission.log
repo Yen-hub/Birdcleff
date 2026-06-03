@@ -1,0 +1,46 @@
+[{"stream_name":"stdout","time":13.868625439,"data":"Available inputs: ['datasets', 'competitions']\n"}
+,{"stream_name":"stdout","time":82.234690749,"data":"Using competition data directory: /kaggle/input/competitions/birdclef-2026\n"}
+,{"stream_name":"stdout","time":128.263435278,"data":"Using checkpoint: /kaggle/input/datasets/luciayen/birdclef2026-smoke-baseline-checkpoint/best.pt\n"}
+,{"stream_name":"stderr","time":129.756748151,"data":"\rinfer:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rinfer:   0%|          | 0/3 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":129.756820237,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":129.756827397,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchaudio/_torchcodec.py\", line 116, in load_with_torchcodec\n"}
+,{"stream_name":"stderr","time":129.757147987,"data":"    decoder = AudioDecoder(uri)\n"}
+,{"stream_name":"stderr","time":129.757166665,"data":"              ^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":129.757172653,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/decoders/_audio_decoder.py\", line 64, in __init__\n"}
+,{"stream_name":"stderr","time":129.75732144,"data":"    self._decoder = create_decoder(source=source, seek_mode=\"approximate\")\n"}
+,{"stream_name":"stderr","time":129.757573078,"data":"                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":129.757592747,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchcodec/decoders/_decoder_utils.py\", line 30, in create_decoder\n"}
+,{"stream_name":"stderr","time":129.757922481,"data":"    return core.create_from_file(source, seek_mode)\n"}
+,{"stream_name":"stderr","time":129.758283276,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":129.758309483,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/_ops.py\", line 819, in __call__\n"}
+,{"stream_name":"stderr","time":129.758591715,"data":"    return self._op(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":129.75862678,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":129.75866018,"data":"RuntimeError: Could not open input file: /kaggle/input/competitions/birdclef-2026/test_soundscapes/BC2026_Test_0001_S05_20250227_010002.ogg No such file or directory\n"}
+,{"stream_name":"stderr","time":129.758668156,"data":"\n"}
+,{"stream_name":"stderr","time":129.758678645,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":129.758708216,"data":"\n"}
+,{"stream_name":"stderr","time":129.758714673,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":129.758721907,"data":"  File \"/kaggle/src/script.py\", line 170, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":129.759079459,"data":"    main()\n"}
+,{"stream_name":"stderr","time":129.759095547,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n"}
+,{"stream_name":"stderr","time":129.759801453,"data":"    return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":129.759977961,"data":"           ^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":129.75999078,"data":"  File \"/kaggle/src/script.py\", line 156, in main\n"}
+,{"stream_name":"stderr","time":129.760367896,"data":"    waveform = read_audio(audio_path, cfg, offset)\n"}
+,{"stream_name":"stderr","time":129.760405681,"data":"               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":129.760413013,"data":"  File \"/kaggle/src/script.py\", line 113, in read_audio\n"}
+,{"stream_name":"stderr","time":129.760605926,"data":"    waveform, sr = torchaudio.load(str(path))\n"}
+,{"stream_name":"stderr","time":129.760748246,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":129.760765754,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchaudio/__init__.py\", line 86, in load\n"}
+,{"stream_name":"stderr","time":129.761015395,"data":"    return load_with_torchcodec(\n"}
+,{"stream_name":"stderr","time":129.761031328,"data":"           ^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":129.761036297,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torchaudio/_torchcodec.py\", line 118, in load_with_torchcodec\n"}
+,{"stream_name":"stderr","time":129.761107097,"data":"    raise RuntimeError(f\"Failed to create AudioDecoder for {uri}: {e}\") from e\n"}
+,{"stream_name":"stderr","time":129.761231829,"data":"RuntimeError: Failed to create AudioDecoder for /kaggle/input/competitions/birdclef-2026/test_soundscapes/BC2026_Test_0001_S05_20250227_010002.ogg: Could not open input file: /kaggle/input/competitions/birdclef-2026/test_soundscapes/BC2026_Test_0001_S05_20250227_010002.ogg No such file or directory\n"}
+,{"stream_name":"stderr","time":133.642133852,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":133.642187722,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":133.975665054,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":133.975707771,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":134.934080332,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":136.622672331,"data":"[NbConvertApp] Writing 303773 bytes to __results__.html\n"}
+]

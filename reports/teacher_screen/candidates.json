@@ -1,0 +1,54 @@
+[
+  {
+    "name": "hgnet_b0",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\harishk_b0_val_output_v3\\harishk_b0_fulltrain_predictions.csv"
+  },
+  {
+    "name": "hgnet_b0_v1",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\harishk_b0_val_output\\harishk_b0_fulltrain_predictions.csv"
+  },
+  {
+    "name": "hgnet_onnx",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\kaggle_kernel_hgnet_fulltrain_validation_luciayen_output_v2\\hgnet_fulltrain_predictions.csv"
+  },
+  {
+    "name": "minerva_ensemble",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\minerva_brigli_val_output\\minerva_brigli_fulltrain_predictions.csv"
+  },
+  {
+    "name": "minerva_b0",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\minerva_brigli_val_output\\minerva_b0_fulltrain_predictions.csv"
+  },
+  {
+    "name": "brigli_b2",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\minerva_brigli_val_output\\brigli_b2_fulltrain_predictions.csv"
+  },
+  {
+    "name": "abhiiiish_openvino",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\abhiiiish_openvino_val_output\\abhiiiish_openvino_fulltrain_predictions.csv"
+  },
+  {
+    "name": "lixin_v27",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\lixin_v27_val_output\\lixin_v27_fulltrain_predictions.csv"
+  },
+  {
+    "name": "teddy_perch_distilled",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\teddy_perch_distilled_val_output\\teddy_perch_distilled_fulltrain_predictions.csv"
+  },
+  {
+    "name": "public_teacher",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\public_teacher_val_output\\public_teacher_fulltrain_predictions.csv"
+  },
+  {
+    "name": "public_teacher_grid",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\public_teacher_grid_output\\public_teacher_fulltrain_grid_predictions.csv"
+  },
+  {
+    "name": "pcen_sed_fullgrid",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1\\submission_sed.csv"
+  },
+  {
+    "name": "pcen_proto_fullgrid",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1\\submission_protossm.csv"
+  }
+]

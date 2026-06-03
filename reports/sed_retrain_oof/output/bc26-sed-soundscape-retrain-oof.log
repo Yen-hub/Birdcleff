@@ -1,0 +1,74 @@
+[{"stream_name":"stderr","time":8.110206645,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.11029158,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.11029614,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.110298831,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.774670046,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.774703463,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.774708473,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.774712499,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":34.939858199,"data":"Device: cuda\n"}
+,{"stream_name":"stdout","time":34.93991273,"data":"GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":34.939919198,"data":"Backbone: tf_efficientnet_b0.ns_jft_in1k\n"}
+,{"stream_name":"stdout","time":34.939945273,"data":"Train duration: 5s | Mel: 256 mels, n_fft=2048, hop=512\n"}
+,{"stream_name":"stdout","time":34.939949942,"data":"Distillation: ON (alpha=1.0)\n"}
+,{"stream_name":"stdout","time":34.939954692,"data":"Batch: 64 | Epochs: 10 | Folds: [0, 1, 2, 3, 4]\n"}
+,{"stream_name":"stdout","time":37.227307052,"data":"\u001b[?25l   \u001b[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\u001b[0m \u001b[32m0.0/12.2 MB\u001b[0m \u001b[31m?\u001b[0m eta \u001b[36m-:--:--\u001b[0m\r\u001b[2K   \u001b[91m━\u001b[0m\u001b[91m╸\u001b[0m\u001b[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\u001b[0m \u001b[32m0.6/12.2 MB\u001b[0m \u001b[31m16.5 MB/s\u001b[0m eta \u001b[36m0:00:01\u001b[0m\r\u001b[2K   \u001b[91m━━━━━━━━━━━━━━\u001b[0m\u001b[91m╸\u001b[0m\u001b[90m━━━━━━━━━━━━━━━━━━━━━━━━━\u001b[0m \u001b[32m4.5/12.2 MB\u001b[0m \u001b[31m66.4 MB/s\u001b[0m eta \u001b[36m0:00:01\u001b[0m\r\u001b[2K   \u001b[91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\u001b[0m\u001b[91m╸\u001b[0m \u001b[32m12.1/12.2 MB\u001b[0m \u001b[31m210.7 MB/s\u001b[0m eta \u001b[36m0:00:01\u001b[0m\r\u001b[2K   \u001b[91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\u001b[0m\u001b[91m╸\u001b[0m \u001b[32m12.1/12.2 MB\u001b[0m \u001b[31m210.7 MB/s\u001b[0m eta \u001b[36m0:00:01\u001b[0m\r\u001b[2K   \u001b[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\u001b[0m \u001b[32m12.2/12.2 MB\u001b[0m \u001b[31m98.0 MB/s\u001b[0m eta \u001b[36m0:00:00\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":37.227350578,"data":"\u001b[?25h\u001b[?25l   \u001b[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\u001b[0m \u001b[32m0.0/714.8 kB\u001b[0m \u001b[31m?\u001b[0m eta \u001b[36m-:--:--\u001b[0m\r\u001b[2K   \u001b[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\u001b[0m \u001b[32m714.8/714.8 kB\u001b[0m \u001b[31m39.1 MB/s\u001b[0m eta \u001b[36m0:00:00\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":37.277992141,"data":"\u001b[?25h\u001b[?25l   \u001b[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\u001b[0m \u001b[32m0.0/166.8 kB\u001b[0m \u001b[31m?\u001b[0m eta \u001b[36m-:--:--\u001b[0m\r\u001b[2K   \u001b[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\u001b[0m \u001b[32m166.8/166.8 kB\u001b[0m \u001b[31m12.0 MB/s\u001b[0m eta \u001b[36m0:00:00\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":40.786947634,"data":"\u001b[?25h\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":40.786984694,"data":"dask-cuda 26.2.0 requires cuda-core==0.3.*, but you have cuda-core 1.0.1 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":40.786991798,"data":"dask-cuda 26.2.0 requires numba-cuda\u003c0.23.0,\u003e=0.22.1, but you have numba-cuda 0.30.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":40.786997806,"data":"distributed-ucxx-cu12 0.48.0 requires numba-cuda[cu12]\u003c0.23.0,\u003e=0.22.1, but you have numba-cuda 0.30.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":40.787003541,"data":"cuml-cu12 26.2.0 requires numba\u003c0.62.0,\u003e=0.60.0, but you have numba 0.65.1 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":40.787048858,"data":"cuml-cu12 26.2.0 requires numba-cuda[cu12]\u003c0.23.0,\u003e=0.22.1, but you have numba-cuda 0.30.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":40.787058555,"data":"ucxx-cu12 0.48.0 requires numba-cuda[cu12]\u003c0.23.0,\u003e=0.22.1, but you have numba-cuda 0.30.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":40.787064974,"data":"cudf-cu12 26.2.1 requires numba\u003c0.62.0,\u003e=0.60.0, but you have numba 0.65.1 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":40.78707135,"data":"cudf-cu12 26.2.1 requires numba-cuda[cu12]\u003c0.23.0,\u003e=0.22.2, but you have numba-cuda 0.30.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":41.57721381,"data":"\u001b[0mFocal audio cache: 35549 entries\n"}
+,{"stream_name":"stdout","time":41.57725478,"data":"Soundscape cache: 739 windows\n"}
+,{"stream_name":"stdout","time":41.98933423,"data":"Soundscape labels: 739/739 windows labeled, 3122 positives, 75 species\n"}
+,{"stream_name":"stdout","time":41.98937638,"data":"\n"}
+,{"stream_name":"stdout","time":41.989384348,"data":"Focal fold distribution:\n"}
+,{"stream_name":"stdout","time":41.98939014,"data":"fold\n"}
+,{"stream_name":"stdout","time":41.989395796,"data":"0    7110\n"}
+,{"stream_name":"stdout","time":41.989401639,"data":"1    7110\n"}
+,{"stream_name":"stdout","time":41.989407912,"data":"2    7110\n"}
+,{"stream_name":"stdout","time":41.989413608,"data":"3    7110\n"}
+,{"stream_name":"stdout","time":41.989420482,"data":"4    7109\n"}
+,{"stream_name":"stdout","time":41.989426483,"data":"Name: count, dtype: int64\n"}
+,{"stream_name":"stdout","time":41.989432548,"data":"\n"}
+,{"stream_name":"stdout","time":41.989438275,"data":"Soundscape fold distribution:\n"}
+,{"stream_name":"stdout","time":41.989444221,"data":"fold\n"}
+,{"stream_name":"stdout","time":41.989449926,"data":"0    155\n"}
+,{"stream_name":"stdout","time":41.98945583,"data":"1    137\n"}
+,{"stream_name":"stdout","time":41.989461546,"data":"2    146\n"}
+,{"stream_name":"stdout","time":41.98946797,"data":"3    149\n"}
+,{"stream_name":"stdout","time":41.989474107,"data":"4    152\n"}
+,{"stream_name":"stdout","time":41.989479837,"data":"Name: count, dtype: int64\n"}
+,{"stream_name":"stdout","time":41.989502898,"data":"\n"}
+,{"stream_name":"stdout","time":41.989507916,"data":"Upsampled 36 rare species (min=20): 35549 -\u003e 36135 samples\n"}
+,{"stream_name":"stdout","time":41.989513008,"data":"S22: 477, non-S22: 262\n"}
+,{"stream_name":"stdout","time":41.989517388,"data":"OK Data loaded\n"}
+,{"stream_name":"stdout","time":42.09176527,"data":"OK Model definitions ready\n"}
+,{"stream_name":"stdout","time":42.324944469,"data":"SC MixUp pool: 739 labeled windows\n"}
+,{"stream_name":"stdout","time":43.551501629,"data":"Focal secondary labels: 4372 files\n"}
+,{"stream_name":"stdout","time":43.551542547,"data":"OK Data pipeline ready\n"}
+,{"stream_name":"stdout","time":43.605327417,"data":"OK Training function ready\n"}
+,{"stream_name":"stdout","time":43.75201013,"data":"\n"}
+,{"stream_name":"stdout","time":43.752058306,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":43.752066167,"data":"FOLD 0\n"}
+,{"stream_name":"stdout","time":43.752070316,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":43.752074492,"data":"  Streams: {'focal': 28906, 'sc': 584}  steps/ep: 460\n"}
+,{"stream_name":"stderr","time":43.938443508,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":43.93846964,"data":"\n"}
+,{"stream_name":"stderr","time":43.938475109,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":46.566427039,"data":"V2 backbone: (1, 1280, 8, 10)  (C=1280)\n"}
+,{"stream_name":"stdout","time":52.105706323,"data":"Perch ONNX loaded: embed_idx=0\n"}
+,{"stream_name":"stdout","time":5719.82571025,"data":"    Ep00: loss=0.3286 cls=0.3164 dist=0.0122 lr=2.6e-04 | ns22: 0.4398 | Av=0.6502 Am=0.4222 In=0.3211 Ma=0.8750 [5667s] *ns22 *macro\n"}
+,{"stream_name":"stdout","time":11446.525703423,"data":"    Ep01: loss=0.0807 cls=0.0717 dist=0.0090 lr=5.0e-04 | ns22: 0.7605 | Av=0.8505 Am=0.7131 In=0.7558 Ma=0.9667 [5727s] *ns22 *macro\n"}
+,{"stream_name":"stdout","time":17253.152570044,"data":"    Ep02: loss=0.0612 cls=0.0540 dist=0.0073 lr=4.8e-04 | ns22: 0.8445 | Av=0.9652 Am=0.7636 In=0.8405 Ma=0.9500 [5807s] *ns22 *macro\n"}
+,{"stream_name":"stdout","time":23118.028169658,"data":"    Ep03: loss=0.0554 cls=0.0492 dist=0.0062 lr=4.3e-04 | ns22: 0.8794 | Av=0.9802 Am=0.7905 In=0.8926 Ma=1.0000 [5865s] *ns22 *macro\n"}
+,{"stream_name":"stdout","time":29134.270134242,"data":"    Ep04: loss=0.0518 cls=0.0463 dist=0.0055 lr=3.5e-04 | ns22: 0.8785 | Av=0.9853 Am=0.8342 In=0.8612 Ma=1.0000 [6016s]\n"}
+,{"stream_name":"stdout","time":35019.700923004,"data":"    Ep05: loss=0.0492 cls=0.0441 dist=0.0051 lr=2.5e-04 | ns22: 0.8828 | Av=0.9888 Am=0.8473 In=0.8596 Ma=1.0000 [5885s] *ns22 *macro\n"}
+,{"stream_name":"stdout","time":40900.612795039,"data":"    Ep06: loss=0.0477 cls=0.0429 dist=0.0048 lr=1.6e-04 | ns22: 0.8915 | Av=0.9952 Am=0.8855 In=0.8507 Ma=1.0000 [5881s] *ns22 *macro\n"}
+]

@@ -1,0 +1,10 @@
+{
+  "rows": 3850,
+  "windows": 477,
+  "labels": 196,
+  "true_rows": 3850,
+  "cache_source": "file",
+  "calibrated_labels": 64,
+  "teacher_path": "data\\external\\public_teacher_val_output\\public_teacher_fulltrain_predictions.csv",
+  "out": "reports\\pseudo_sed\\iterative_teacher739_manifest.csv"
+}

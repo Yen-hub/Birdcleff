@@ -1,0 +1,15 @@
+{
+  "prediction_windows": 11988,
+  "prediction_files": 999,
+  "window_cache_rows": 739,
+  "window_cache_files": 66,
+  "file_cache_rows": 10658,
+  "file_cache_expanded_windows": 127896,
+  "grid_in_window_cache": 739,
+  "grid_missing_window_cache": 11249,
+  "grid_in_file_cache": 11988,
+  "grid_missing_file_cache": 0,
+  "labeled_windows_in_grid": 739,
+  "window_cache_coverage_pct": 6.1645,
+  "file_cache_coverage_pct": 100.0
+}

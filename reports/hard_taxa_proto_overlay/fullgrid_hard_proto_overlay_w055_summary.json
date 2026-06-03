@@ -1,0 +1,12 @@
+{
+  "rows": 11988,
+  "labels": [
+    "undtin1",
+    "magant1",
+    "517063"
+  ],
+  "weight": 0.4,
+  "anchor": "reports\\hard_taxa_proto_overlay\\fullgrid_rank_anchor_w055.csv",
+  "sidecar": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1\\submission_protossm.csv",
+  "out": "reports\\hard_taxa_proto_overlay\\fullgrid_hard_proto_overlay_w055.csv"
+}

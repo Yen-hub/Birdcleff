@@ -1,0 +1,59 @@
+[
+  {
+    "passes_gate": true,
+    "headline_delta_auc": 0.00030668063042216254,
+    "hard_label_wins": 1,
+    "hard_label_losses": 0,
+    "positive_grouped_slices": 23,
+    "negative_grouped_slices": 1,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.9972382048331415,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": 0.0,
+        "candidate": "experiment_screen_today/w040_all3.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.9986244841815681,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": 0.0,
+        "candidate": "experiment_screen_today/w040_all3.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.9841680541181058,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": 0.0036898708545199943,
+        "candidate": "experiment_screen_today/w040_all3.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.9904632152588556,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": 0.008446866485013693,
+        "candidate": "experiment_screen_today/w040_all3.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.9770114942528736,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": 0.011059877038225085,
+        "candidate": "experiment_screen_today/w040_all3.csv"
+      }
+    ],
+    "candidate": "experiment_screen_today/w040_all3.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\reports\\experiment_screen_today\\w040_all3.csv"
+  }
+]

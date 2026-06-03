@@ -1,0 +1,100 @@
+[{"stream_name":"stderr","time":8.016867803,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.016991043,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.017008425,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.017013744,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.809348617,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.809386866,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.809392832,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.809397401,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.442095426,"data":"ONNX Runtime installed\n"}
+,{"stream_name":"stdout","time":75.782487471,"data":"TF 2.20 installed\n"}
+,{"stream_name":"stdout","time":75.782549031,"data":"ONNX Runtime available ✅\n"}
+,{"stream_name":"stdout","time":75.811677894,"data":"MODE = submit\n"}
+,{"stream_name":"stdout","time":99.458696728,"data":"✅ V18 CFG loaded\n"}
+,{"stream_name":"stdout","time":99.458740976,"data":"  n_epochs=40  patience=8  oof_n_splits=3  mlp_max_iter=200\n"}
+,{"stream_name":"stdout","time":99.458749719,"data":"Config ready\n"}
+,{"stream_name":"stdout","time":99.458756071,"data":"  run_oof=False  verbose=False  dryrun=0\n"}
+,{"stream_name":"stdout","time":99.722678665,"data":"Classes: 234 | Fully-labeled files: 59\n"}
+,{"stream_name":"stdout","time":99.722736579,"data":"Full-file windows: 708 | Active classes: 71\n"}
+,{"stream_name":"stdout","time":110.390942965,"data":"Using ONNX Perch (150x faster)\n"}
+,{"stream_name":"stdout","time":110.390998495,"data":"Mapped: 203 / 234 species have a Perch logit\n"}
+,{"stream_name":"stdout","time":110.632025074,"data":"Unmapped species total:        31\n"}
+,{"stream_name":"stdout","time":110.632068688,"data":"Species with genus proxy:      3\n"}
+,{"stream_name":"stdout","time":110.632076188,"data":"Species still without signal:  28\n"}
+,{"stream_name":"stdout","time":110.632091655,"data":"\n"}
+,{"stream_name":"stdout","time":110.632096459,"data":"Proxy targets:\n"}
+,{"stream_name":"stdout","time":110.632100169,"data":"  1491113      (Amphibia  ) ← 9 Perch genus matches\n"}
+,{"stream_name":"stdout","time":110.632104899,"data":"  1595929      (Amphibia  ) ← 2 Perch genus matches\n"}
+,{"stream_name":"stdout","time":110.632108724,"data":"  25073        (Amphibia  ) ← 6 Perch genus matches\n"}
+,{"stream_name":"stdout","time":110.696546965,"data":"✅ Perch inference engine (ONNX + multithreaded I/O) defined\n"}
+,{"stream_name":"stdout","time":110.836593845,"data":"USE_ONNX = True  (cache will be built with ONNX)\n"}
+,{"stream_name":"stdout","time":110.83664673,"data":"No cache found — building from scratch (~1.5 min)\n"}
+,{"stream_name":"stdout","time":110.836658605,"data":"Building Perch cache from 59 training files…\n"}
+,{"stream_name":"stdout","time":250.373781607,"data":"  Perch pass done in 139.4s  scores=(708, 234) embs=(708, 1536)\n"}
+,{"stream_name":"stdout","time":250.373857575,"data":"  Cache saved to /kaggle/working/cache\n"}
+,{"stream_name":"stdout","time":250.373868399,"data":"Loading Perch cache from: /kaggle/working/cache\n"}
+,{"stream_name":"stdout","time":250.373877187,"data":"  scores ← 'scores'  shape=(708, 234)\n"}
+,{"stream_name":"stdout","time":250.374005959,"data":"  embs   ← 'embs'  shape=(708, 1536)\n"}
+,{"stream_name":"stdout","time":250.374029458,"data":"  primary_labels schema OK\n"}
+,{"stream_name":"stdout","time":250.374985198,"data":"sc_tr: (708, 234)  emb_tr: (708, 1536)  Y_FULL_aligned: (708, 234)\n"}
+,{"stream_name":"stdout","time":250.462418726,"data":"✅ Temporal smoothing helper defined\n"}
+,{"stream_name":"stdout","time":250.502462275,"data":"✅ Prior table functions defined\n"}
+,{"stream_name":"stdout","time":250.535108117,"data":"✅ File-level confidence scaling defined\n"}
+,{"stream_name":"stdout","time":250.57092424,"data":"✅ Temperatures: 171 event species (T=1.10), 63 texture species (T=0.95)\n"}
+,{"stream_name":"stdout","time":250.845609391,"data":"✅ CHANGE 1: Upgraded MLP probe (pca_dim=64, hidden=(128,64), max_iter=300, min_pos=5)\n"}
+,{"stream_name":"stdout","time":254.165879373,"data":"✅ Vectorized MLP probe inference defined\n"}
+,{"stream_name":"stdout","time":254.215813593,"data":"✅ CHANGE 2: Isotonic calibration + per-class threshold optimization defined\n"}
+,{"stream_name":"stdout","time":254.250522894,"data":"✅ Rank-aware scaling defined\n"}
+,{"stream_name":"stdout","time":254.286253245,"data":"✅ Adaptive delta smoothing defined\n"}
+,{"stream_name":"stdout","time":254.694259066,"data":"✅ CHANGE 4: LightProtoSSM with cross-attention (2 heads) + SWA defined\n"}
+,{"stream_name":"stdout","time":254.733664279,"data":"✅ CHANGE 3: TTA with 5 circular shifts defined\n"}
+,{"stream_name":"stdout","time":254.786984181,"data":"✅ ResidualSSM defined (~439K params, ~20s training)\n"}
+,{"stream_name":"stdout","time":254.819960447,"data":"Submit mode: skipping OOF evaluation\n"}
+,{"stream_name":"stdout","time":254.934042908,"data":"No hidden test — dry-run on 20 train files\n"}
+,{"stream_name":"stdout","time":299.803735274,"data":"Test scores: (240, 234)\n"}
+,{"stream_name":"stdout","time":300.357132381,"data":"LightProtoSSM params: 723,093\n"}
+,{"stream_name":"stdout","time":313.108739992,"data":"LightProtoSSM trained — best loss=0.9858\n"}
+,{"stream_name":"stdout","time":313.108814264,"data":"ProtoSSM training: 13.0s\n"}
+,{"stream_name":"stdout","time":313.318989296,"data":"Embedding: (708, 1536) → PCA: (708, 64)  (variance retained: 81.47%)\n"}
+,{"stream_name":"stdout","time":313.319036057,"data":"Training MLP probes for 58 species (\u003e= 5 pos windows)...\n"}
+,{"stream_name":"stdout","time":327.825572444,"data":"Trained 58 MLP probes\n"}
+,{"stream_name":"stdout","time":328.295629306,"data":"Calibrated 31 classes\n"}
+,{"stream_name":"stdout","time":328.295694911,"data":"Mean threshold: 0.468\n"}
+,{"stream_name":"stdout","time":328.295704469,"data":"Range: [0.25, 0.50]\n"}
+,{"stream_name":"stdout","time":328.29571124,"data":"Residuals: mean=-0.2115  std=0.2051  abs_mean=0.2220\n"}
+,{"stream_name":"stdout","time":328.295717862,"data":"ResidualSSM params: 176,010\n"}
+,{"stream_name":"stdout","time":330.36778038,"data":"ResidualSSM trained — best val MSE=0.023973\n"}
+,{"stream_name":"stdout","time":330.36781284,"data":"Correction magnitude: mean_abs=0.2111  max=0.7447\n"}
+,{"stream_name":"stdout","time":330.36781972,"data":"ResidualSSM training: 1.8s\n"}
+,{"stream_name":"stdout","time":330.367824984,"data":"Correction applied — mean_abs=0.2034  score range [-8.365, 7.399]\n"}
+,{"stream_name":"stdout","time":330.367830363,"data":"\n"}
+,{"stream_name":"stdout","time":330.367835669,"data":"submission.csv saved — shape (240, 235)\n"}
+,{"stream_name":"stdout","time":330.367841079,"data":"Total wall time: 3.8 min\n"}
+,{"stream_name":"stdout","time":330.369155553,"data":"Memory freed. Ready for SED cell.\n"}
+,{"stream_name":"stdout","time":372.100251475,"data":"SED dir: /kaggle/input/datasets/tuckerarrants/bc2026-distilled-sed-public\n"}
+,{"stream_name":"stdout","time":372.100307023,"data":"SED folds loaded: ['sed_fold0.onnx', 'sed_fold1.onnx', 'sed_fold2.onnx', 'sed_fold3.onnx', 'sed_fold4.onnx']\n"}
+,{"stream_name":"stdout","time":390.968159755,"data":"SED: 1/20 | 18.9s\n"}
+,{"stream_name":"stdout","time":437.679070446,"data":"SED: 20/20 | 65.7s\n"}
+,{"stream_name":"stdout","time":437.679117186,"data":"Saved submission_sed.csv: (240, 235)\n"}
+,{"stream_name":"stdout","time":439.526951796,"data":"[v215] v5 SED dir: /kaggle/input/datasets/needless090/birdclef2026-sed-v5-trio\n"}
+,{"stream_name":"stdout","time":440.830158518,"data":"  v5 loaded: v5_cluster_aware.onnx\n"}
+,{"stream_name":"stdout","time":442.921028113,"data":"  v5 loaded: v5_focal.onnx\n"}
+,{"stream_name":"stdout","time":444.203829337,"data":"  v5 loaded: v5_pseudo2.onnx\n"}
+,{"stream_name":"stdout","time":446.352542266,"data":"  v5 loaded: v5_pseudo.onnx\n"}
+,{"stream_name":"stdout","time":446.561537434,"data":"  v5 loaded: v5_external.onnx\n"}
+,{"stream_name":"stdout","time":448.52294681,"data":"v5 SED: 1/20 | 2.0s\n"}
+,{"stream_name":"stdout","time":481.544566415,"data":"v5 SED: 20/20 | 35.1s\n"}
+,{"stream_name":"stdout","time":481.544608215,"data":"[v215] Saved submission_v5.csv: (240, 235), total 35.2s\n"}
+,{"stream_name":"stdout","time":481.79668078,"data":"[v215] 3-way: Proto=0.45, SED=0.40, v5=0.15\n"}
+,{"stream_name":"stdout","time":481.796728122,"data":"[v221] sonotype mirror: 10 cols\n"}
+,{"stream_name":"stdout","time":481.796735808,"data":"[v221] adaptive threshold: 44 rare species\n"}
+,{"stream_name":"stdout","time":481.796741264,"data":"Dry-run row_ids do not match public sample; writing sample-aligned validation submission.\n"}
+,{"stream_name":"stderr","time":487.553185628,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":487.553252179,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":487.768523408,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":487.768576157,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":488.761879318,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":489.222889059,"data":"[NbConvertApp] Writing 165244 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":492.853127844,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":494.474228704,"data":"[NbConvertApp] Writing 746464 bytes to __results__.html\n"}
+]

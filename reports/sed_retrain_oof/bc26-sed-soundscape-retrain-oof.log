@@ -1,0 +1,238 @@
+[{"stream_name":"stderr","time":6.44040231,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.440480454,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.440484681,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.44048722,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.019743507,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.019794443,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.019800184,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.019805109,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":30.000244102,"data":"Device: cuda\n"}
+,{"stream_name":"stdout","time":30.000298914,"data":"GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":30.000304425,"data":"Backbone: tf_efficientnet_b0.ns_jft_in1k\n"}
+,{"stream_name":"stdout","time":30.000309362,"data":"Train duration: 5s | Mel: 256 mels, n_fft=2048, hop=512\n"}
+,{"stream_name":"stdout","time":30.000313899,"data":"Distillation: ON (alpha=1.0)\n"}
+,{"stream_name":"stdout","time":30.000319942,"data":"Batch: 64 | Epochs: 10 | Folds: [0, 1, 2, 3, 4]\n"}
+,{"stream_name":"stdout","time":63.213865431,"data":"\u001b[33mWARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('\u003cpip._vendor.urllib3.connection.HTTPSConnection object at 0x7b36759df4a0\u003e: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/onnxscript/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":95.703373441,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('\u003cpip._vendor.urllib3.connection.HTTPSConnection object at 0x7b3674f83d10\u003e: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/onnxscript/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":128.739041981,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('\u003cpip._vendor.urllib3.connection.HTTPSConnection object at 0x7b36750f2b40\u003e: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/onnxscript/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":162.755706433,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('\u003cpip._vendor.urllib3.connection.HTTPSConnection object at 0x7b3674f665d0\u003e: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/onnxscript/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":198.75806845,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('\u003cpip._vendor.urllib3.connection.HTTPSConnection object at 0x7b3674f66de0\u003e: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/onnxscript/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":230.766304352,"data":"\u001b[0m\u001b[31mERROR: Could not find a version that satisfies the requirement onnxscript (from versions: none)\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":230.766344914,"data":"\u001b[0m\u001b[31mERROR: No matching distribution found for onnxscript\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":231.475417553,"data":"\u001b[0mFocal audio cache: 35549 entries\n"}
+,{"stream_name":"stdout","time":231.475452595,"data":"Soundscape cache: 739 windows\n"}
+,{"stream_name":"stdout","time":231.858363685,"data":"Soundscape labels: 739/739 windows labeled, 3122 positives, 75 species\n"}
+,{"stream_name":"stdout","time":231.85840451,"data":"\n"}
+,{"stream_name":"stdout","time":231.858408694,"data":"Focal fold distribution:\n"}
+,{"stream_name":"stdout","time":231.858426738,"data":"fold\n"}
+,{"stream_name":"stdout","time":231.858430949,"data":"0    7110\n"}
+,{"stream_name":"stdout","time":231.858435072,"data":"1    7110\n"}
+,{"stream_name":"stdout","time":231.858439198,"data":"2    7110\n"}
+,{"stream_name":"stdout","time":231.858443256,"data":"3    7110\n"}
+,{"stream_name":"stdout","time":231.858447323,"data":"4    7109\n"}
+,{"stream_name":"stdout","time":231.858451196,"data":"Name: count, dtype: int64\n"}
+,{"stream_name":"stdout","time":231.85845476,"data":"\n"}
+,{"stream_name":"stdout","time":231.858458124,"data":"Soundscape fold distribution:\n"}
+,{"stream_name":"stdout","time":231.8584616,"data":"fold\n"}
+,{"stream_name":"stdout","time":231.858465074,"data":"0    155\n"}
+,{"stream_name":"stdout","time":231.858468525,"data":"1    137\n"}
+,{"stream_name":"stdout","time":231.858471966,"data":"2    146\n"}
+,{"stream_name":"stdout","time":231.85847547,"data":"3    149\n"}
+,{"stream_name":"stdout","time":231.858478943,"data":"4    152\n"}
+,{"stream_name":"stdout","time":231.858482327,"data":"Name: count, dtype: int64\n"}
+,{"stream_name":"stdout","time":231.858485917,"data":"\n"}
+,{"stream_name":"stdout","time":231.85848931,"data":"Upsampled 36 rare species (min=20): 35549 -\u003e 36135 samples\n"}
+,{"stream_name":"stdout","time":231.858493311,"data":"S22: 477, non-S22: 262\n"}
+,{"stream_name":"stdout","time":231.858496738,"data":"OK Data loaded\n"}
+,{"stream_name":"stdout","time":231.950459108,"data":"OK Model definitions ready\n"}
+,{"stream_name":"stdout","time":232.162161342,"data":"SC MixUp pool: 739 labeled windows\n"}
+,{"stream_name":"stdout","time":233.363675214,"data":"Focal secondary labels: 4372 files\n"}
+,{"stream_name":"stdout","time":233.363726444,"data":"OK Data pipeline ready\n"}
+,{"stream_name":"stdout","time":233.412474245,"data":"OK Training function ready\n"}
+,{"stream_name":"stdout","time":233.564629531,"data":"\n"}
+,{"stream_name":"stdout","time":233.564655754,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":233.564660402,"data":"FOLD 0\n"}
+,{"stream_name":"stdout","time":233.564663927,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":233.564667664,"data":"  Streams: {'focal': 28906, 'sc': 584}  steps/ep: 460\n"}
+,{"stream_name":"stderr","time":297.636733468,"data":"'[Errno -3] Temporary failure in name resolution' thrown while requesting HEAD https://huggingface.co/timm/tf_efficientnet_b0.ns_jft_in1k/resolve/main/model.safetensors\n"}
+,{"stream_name":"stderr","time":297.636779773,"data":"\n"}
+,{"stream_name":"stderr","time":297.636785566,"data":"'[Errno -3] Temporary failure in name resolution' thrown while requesting HEAD https://huggingface.co/timm/tf_efficientnet_b0.ns_jft_in1k/resolve/main/model.safetensors\n"}
+,{"stream_name":"stderr","time":297.637643632,"data":"Retrying in 1s [Retry 1/5].\n"}
+,{"stream_name":"stderr","time":297.637669413,"data":"\n"}
+,{"stream_name":"stderr","time":297.637672424,"data":"Retrying in 1s [Retry 1/5].\n"}
+,{"stream_name":"stderr","time":301.712192043,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":301.712216292,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":301.712223289,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":301.712437474,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":301.712446203,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":301.712737349,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":301.713467554,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":301.713476559,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":301.713481834,"data":"Exception encountered at \"In [9]\":\n"}
+,{"stream_name":"stderr","time":301.713486622,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":301.713491136,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":301.713495345,"data":"/tmp/ipykernel_23/3133795892.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":301.713499651,"data":"     18         val_sc_df_k = sc_cache_meta[vm].reset_index(drop=True)\n"}
+,{"stream_name":"stderr","time":301.713506312,"data":"     19 \n"}
+,{"stream_name":"stderr","time":301.713514351,"data":"---\u003e 20         best_ns22_state, best_macro_state, hist = train_fold(fold_k)\n"}
+,{"stream_name":"stderr","time":301.713517396,"data":"     21         all_hist[fold_k] = hist\n"}
+,{"stream_name":"stderr","time":301.713520017,"data":"     22 \n"}
+,{"stream_name":"stderr","time":301.713523737,"data":"\n"}
+,{"stream_name":"stderr","time":301.713527133,"data":"/tmp/ipykernel_23/525994013.py in train_fold(fold_k)\n"}
+,{"stream_name":"stderr","time":301.713530013,"data":"     69     print(f\"  Streams: {dict(zip(names, sizes))}  steps/ep: {nst}\")\n"}
+,{"stream_name":"stderr","time":301.713532788,"data":"     70 \n"}
+,{"stream_name":"stderr","time":301.713535308,"data":"---\u003e 71     m = make_model()\n"}
+,{"stream_name":"stderr","time":301.713537988,"data":"     72     mel_transform = MelSpecTransform().to(device)\n"}
+,{"stream_name":"stderr","time":301.713540788,"data":"     73     spec_augment = SpecAugment().to(device)\n"}
+,{"stream_name":"stderr","time":301.713543428,"data":"\n"}
+,{"stream_name":"stderr","time":301.713545917,"data":"/tmp/ipykernel_23/2399956663.py in make_model()\n"}
+,{"stream_name":"stderr","time":301.713548535,"data":"    187 \n"}
+,{"stream_name":"stderr","time":301.713551116,"data":"    188 def make_model():\n"}
+,{"stream_name":"stderr","time":301.713553742,"data":"--\u003e 189         return BirdSEDModel(BACKBONE_NAME).to(device)\n"}
+,{"stream_name":"stderr","time":301.713556431,"data":"    190 \n"}
+,{"stream_name":"stderr","time":301.713558956,"data":"    191 print(\"OK Model definitions ready\")\n"}
+,{"stream_name":"stderr","time":301.713561756,"data":"\n"}
+,{"stream_name":"stderr","time":301.713564276,"data":"/tmp/ipykernel_23/2399956663.py in __init__(self, backbone_name, num_classes, drop_path_rate, hidden_dim)\n"}
+,{"stream_name":"stderr","time":301.713567131,"data":"    135                  drop_path_rate=0.1, hidden_dim=512):\n"}
+,{"stream_name":"stderr","time":301.713581846,"data":"    136         super().__init__()\n"}
+,{"stream_name":"stderr","time":301.713584691,"data":"--\u003e 137         self.backbone = timm.create_model(\n"}
+,{"stream_name":"stderr","time":301.713587392,"data":"    138             backbone_name, pretrained=True, in_chans=1,\n"}
+,{"stream_name":"stderr","time":301.713590108,"data":"    139             num_classes=0, global_pool=\"\", drop_path_rate=drop_path_rate,\n"}
+,{"stream_name":"stderr","time":301.713592944,"data":"\n"}
+,{"stream_name":"stderr","time":301.713595628,"data":"/usr/local/lib/python3.12/dist-packages/timm/models/_factory.py in create_model(model_name, pretrained, pretrained_cfg, pretrained_cfg_overlay, checkpoint_path, cache_dir, scriptable, exportable, no_jit, **kwargs)\n"}
+,{"stream_name":"stderr","time":301.713599623,"data":"    136     create_fn = model_entrypoint(model_name)\n"}
+,{"stream_name":"stderr","time":301.713602289,"data":"    137     with set_layer_config(scriptable=scriptable, exportable=exportable, no_jit=no_jit):\n"}
+,{"stream_name":"stderr","time":301.713638671,"data":"--\u003e 138         model = create_fn(\n"}
+,{"stream_name":"stderr","time":301.713644485,"data":"    139             pretrained=pretrained,\n"}
+,{"stream_name":"stderr","time":301.713648438,"data":"    140             pretrained_cfg=pretrained_cfg,\n"}
+,{"stream_name":"stderr","time":301.713652534,"data":"\n"}
+,{"stream_name":"stderr","time":301.71365722,"data":"/usr/local/lib/python3.12/dist-packages/timm/models/efficientnet.py in tf_efficientnet_b0(pretrained, **kwargs)\n"}
+,{"stream_name":"stderr","time":301.713661724,"data":"   2434     kwargs.setdefault('bn_eps', BN_EPS_TF_DEFAULT)\n"}
+,{"stream_name":"stderr","time":301.713665671,"data":"   2435     kwargs.setdefault('pad_type', 'same')\n"}
+,{"stream_name":"stderr","time":301.713671645,"data":"-\u003e 2436     model = _gen_efficientnet(\n"}
+,{"stream_name":"stderr","time":301.713679164,"data":"   2437         'tf_efficientnet_b0', channel_multiplier=1.0, depth_multiplier=1.0, pretrained=pretrained, **kwargs)\n"}
+,{"stream_name":"stderr","time":301.713682125,"data":"   2438     return model\n"}
+,{"stream_name":"stderr","time":301.713684711,"data":"\n"}
+,{"stream_name":"stderr","time":301.71368724,"data":"/usr/local/lib/python3.12/dist-packages/timm/models/efficientnet.py in _gen_efficientnet(variant, channel_multiplier, depth_multiplier, channel_divisor, group_size, pretrained, **kwargs)\n"}
+,{"stream_name":"stderr","time":301.713690156,"data":"    762         **kwargs,\n"}
+,{"stream_name":"stderr","time":301.713692855,"data":"    763     )\n"}
+,{"stream_name":"stderr","time":301.713695423,"data":"--\u003e 764     model = _create_effnet(variant, pretrained, **model_kwargs)\n"}
+,{"stream_name":"stderr","time":301.713698204,"data":"    765     return model\n"}
+,{"stream_name":"stderr","time":301.7137008,"data":"    766 \n"}
+,{"stream_name":"stderr","time":301.713703303,"data":"\n"}
+,{"stream_name":"stderr","time":301.713705813,"data":"/usr/local/lib/python3.12/dist-packages/timm/models/efficientnet.py in _create_effnet(variant, pretrained, **kwargs)\n"}
+,{"stream_name":"stderr","time":301.713708595,"data":"    463     pretrained_strict = kwargs.pop('pretrained_strict', True)\n"}
+,{"stream_name":"stderr","time":301.713711288,"data":"    464 \n"}
+,{"stream_name":"stderr","time":301.713713903,"data":"--\u003e 465     model = build_model_with_cfg(\n"}
+,{"stream_name":"stderr","time":301.713716564,"data":"    466         model_cls,\n"}
+,{"stream_name":"stderr","time":301.713719162,"data":"    467         variant,\n"}
+,{"stream_name":"stderr","time":301.713725589,"data":"\n"}
+,{"stream_name":"stderr","time":301.713728516,"data":"/usr/local/lib/python3.12/dist-packages/timm/models/_builder.py in build_model_with_cfg(model_cls, variant, pretrained, pretrained_cfg, pretrained_cfg_overlay, model_cfg, feature_cfg, pretrained_strict, pretrained_filter_fn, cache_dir, kwargs_filter, **kwargs)\n"}
+,{"stream_name":"stderr","time":301.713731726,"data":"    455     num_classes_pretrained = 0 if features else getattr(model, 'num_classes', kwargs.get('num_classes', 1000))\n"}
+,{"stream_name":"stderr","time":301.713734522,"data":"    456     if pretrained:\n"}
+,{"stream_name":"stderr","time":301.713737159,"data":"--\u003e 457         load_pretrained(\n"}
+,{"stream_name":"stderr","time":301.713739935,"data":"    458             model,\n"}
+,{"stream_name":"stderr","time":301.713742559,"data":"    459             pretrained_cfg=pretrained_cfg,\n"}
+,{"stream_name":"stderr","time":301.713745207,"data":"\n"}
+,{"stream_name":"stderr","time":301.713747785,"data":"/usr/local/lib/python3.12/dist-packages/timm/models/_builder.py in load_pretrained(model, pretrained_cfg, num_classes, in_chans, filter_fn, strict, cache_dir)\n"}
+,{"stream_name":"stderr","time":301.713750693,"data":"    224                 state_dict = load_state_dict_from_hf(*pretrained_loc, cache_dir=cache_dir)\n"}
+,{"stream_name":"stderr","time":301.713753455,"data":"    225         else:\n"}
+,{"stream_name":"stderr","time":301.713756065,"data":"--\u003e 226             state_dict = load_state_dict_from_hf(pretrained_loc, weights_only=True, cache_dir=cache_dir)\n"}
+,{"stream_name":"stderr","time":301.713758885,"data":"    227     elif load_from == 'local-dir':\n"}
+,{"stream_name":"stderr","time":301.713761539,"data":"    228         _logger.info(f'Loading pretrained weights from local directory ({pretrained_loc})')\n"}
+,{"stream_name":"stderr","time":301.713764294,"data":"\n"}
+,{"stream_name":"stderr","time":301.713767248,"data":"/usr/local/lib/python3.12/dist-packages/timm/models/_hub.py in load_state_dict_from_hf(model_id, filename, weights_only, cache_dir)\n"}
+,{"stream_name":"stderr","time":301.713770105,"data":"    225         for safe_filename in _get_safe_alternatives(filename):\n"}
+,{"stream_name":"stderr","time":301.713777956,"data":"    226             try:\n"}
+,{"stream_name":"stderr","time":301.713780599,"data":"--\u003e 227                 cached_safe_file = hf_hub_download(\n"}
+,{"stream_name":"stderr","time":301.713783311,"data":"    228                     repo_id=hf_model_id,\n"}
+,{"stream_name":"stderr","time":301.71378596,"data":"    229                     filename=safe_filename,\n"}
+,{"stream_name":"stderr","time":301.713788695,"data":"\n"}
+,{"stream_name":"stderr","time":301.71379123,"data":"/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_validators.py in _inner_fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":301.713793984,"data":"     86         kwargs = smoothly_deprecate_legacy_arguments(fn_name=fn.__name__, kwargs=kwargs)\n"}
+,{"stream_name":"stderr","time":301.713796745,"data":"     87 \n"}
+,{"stream_name":"stderr","time":301.713799299,"data":"---\u003e 88         return fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":301.713802005,"data":"     89 \n"}
+,{"stream_name":"stderr","time":301.713806475,"data":"     90     return _inner_fn  # type: ignore\n"}
+,{"stream_name":"stderr","time":301.713809196,"data":"\n"}
+,{"stream_name":"stderr","time":301.713811897,"data":"/usr/local/lib/python3.12/dist-packages/huggingface_hub/file_download.py in hf_hub_download(repo_id, filename, subfolder, repo_type, revision, library_name, library_version, cache_dir, local_dir, user_agent, force_download, etag_timeout, token, local_files_only, headers, endpoint, tqdm_class, dry_run)\n"}
+,{"stream_name":"stderr","time":301.713818222,"data":"    995         )\n"}
+,{"stream_name":"stderr","time":301.713821076,"data":"    996     else:\n"}
+,{"stream_name":"stderr","time":301.713823897,"data":"--\u003e 997         return _hf_hub_download_to_cache_dir(\n"}
+,{"stream_name":"stderr","time":301.713826702,"data":"    998             # Destination\n"}
+,{"stream_name":"stderr","time":301.713829497,"data":"    999             cache_dir=cache_dir,\n"}
+,{"stream_name":"stderr","time":301.713832276,"data":"\n"}
+,{"stream_name":"stderr","time":301.71383487,"data":"/usr/local/lib/python3.12/dist-packages/huggingface_hub/file_download.py in _hf_hub_download_to_cache_dir(cache_dir, repo_id, filename, repo_type, revision, endpoint, etag_timeout, headers, token, local_files_only, force_download, tqdm_class, dry_run)\n"}
+,{"stream_name":"stderr","time":301.713838183,"data":"   1128                 logger.info(\"No local file found. Retrying..\")\n"}
+,{"stream_name":"stderr","time":301.713841038,"data":"   1129                 (url_to_download, etag, commit_hash, expected_size, xet_file_data, head_call_error) = (\n"}
+,{"stream_name":"stderr","time":301.713843931,"data":"-\u003e 1130                     _get_metadata_or_catch_error(\n"}
+,{"stream_name":"stderr","time":301.713846633,"data":"   1131                         repo_id=repo_id,\n"}
+,{"stream_name":"stderr","time":301.713849348,"data":"   1132                         filename=filename,\n"}
+,{"stream_name":"stderr","time":301.713852032,"data":"\n"}
+,{"stream_name":"stderr","time":301.713854599,"data":"/usr/local/lib/python3.12/dist-packages/huggingface_hub/file_download.py in _get_metadata_or_catch_error(repo_id, filename, repo_type, revision, endpoint, etag_timeout, headers, token, local_files_only, relative_filename, storage_folder, retry_on_errors)\n"}
+,{"stream_name":"stderr","time":301.713857657,"data":"   1667         try:\n"}
+,{"stream_name":"stderr","time":301.713860902,"data":"   1668             try:\n"}
+,{"stream_name":"stderr","time":301.713864476,"data":"-\u003e 1669                 metadata = get_hf_file_metadata(\n"}
+,{"stream_name":"stderr","time":301.713867223,"data":"   1670                     url=url,\n"}
+,{"stream_name":"stderr","time":301.713869905,"data":"   1671                     timeout=etag_timeout,\n"}
+,{"stream_name":"stderr","time":301.713872642,"data":"\n"}
+,{"stream_name":"stderr","time":301.71387517,"data":"/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_validators.py in _inner_fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":301.713878035,"data":"     86         kwargs = smoothly_deprecate_legacy_arguments(fn_name=fn.__name__, kwargs=kwargs)\n"}
+,{"stream_name":"stderr","time":301.713880799,"data":"     87 \n"}
+,{"stream_name":"stderr","time":301.713883465,"data":"---\u003e 88         return fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":301.713886161,"data":"     89 \n"}
+,{"stream_name":"stderr","time":301.713888709,"data":"     90     return _inner_fn  # type: ignore\n"}
+,{"stream_name":"stderr","time":301.713891369,"data":"\n"}
+,{"stream_name":"stderr","time":301.713894008,"data":"/usr/local/lib/python3.12/dist-packages/huggingface_hub/file_download.py in get_hf_file_metadata(url, token, timeout, library_name, library_version, user_agent, headers, endpoint, retry_on_errors)\n"}
+,{"stream_name":"stderr","time":301.713896962,"data":"   1589 \n"}
+,{"stream_name":"stderr","time":301.713899677,"data":"   1590     # Retrieve metadata\n"}
+,{"stream_name":"stderr","time":301.713902366,"data":"-\u003e 1591     response = _httpx_follow_relative_redirects_with_backoff(\n"}
+,{"stream_name":"stderr","time":301.713907155,"data":"   1592         method=\"HEAD\", url=url, headers=hf_headers, timeout=timeout, retry_on_errors=retry_on_errors\n"}
+,{"stream_name":"stderr","time":301.713910113,"data":"   1593     )\n"}
+,{"stream_name":"stderr","time":301.713912707,"data":"\n"}
+,{"stream_name":"stderr","time":301.713915257,"data":"/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_http.py in _httpx_follow_relative_redirects_with_backoff(method, url, retry_on_errors, **httpx_kwargs)\n"}
+,{"stream_name":"stderr","time":301.713918258,"data":"    683 \n"}
+,{"stream_name":"stderr","time":301.713920817,"data":"    684     while True:\n"}
+,{"stream_name":"stderr","time":301.71392343,"data":"--\u003e 685         response = http_backoff(\n"}
+,{"stream_name":"stderr","time":301.713926115,"data":"    686             method=method,\n"}
+,{"stream_name":"stderr","time":301.713928851,"data":"    687             url=url,\n"}
+,{"stream_name":"stderr","time":301.713931507,"data":"\n"}
+,{"stream_name":"stderr","time":301.713934072,"data":"/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_http.py in http_backoff(method, url, max_retries, base_wait_time, max_wait_time, retry_on_exceptions, retry_on_status_codes, **kwargs)\n"}
+,{"stream_name":"stderr","time":301.713937028,"data":"    557     \u003e issue on [Github](https://github.com/huggingface/huggingface_hub).\n"}
+,{"stream_name":"stderr","time":301.713939848,"data":"    558     \"\"\"\n"}
+,{"stream_name":"stderr","time":301.713942541,"data":"--\u003e 559     return next(\n"}
+,{"stream_name":"stderr","time":301.713945206,"data":"    560         _http_backoff_base(\n"}
+,{"stream_name":"stderr","time":301.713947838,"data":"    561             method=method,\n"}
+,{"stream_name":"stderr","time":301.713950505,"data":"\n"}
+,{"stream_name":"stderr","time":301.713953032,"data":"/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_http.py in _http_backoff_base(method, url, max_retries, base_wait_time, max_wait_time, retry_on_exceptions, retry_on_status_codes, stream, **kwargs)\n"}
+,{"stream_name":"stderr","time":301.713955999,"data":"    465                         return\n"}
+,{"stream_name":"stderr","time":301.713958617,"data":"    466             else:\n"}
+,{"stream_name":"stderr","time":301.713961228,"data":"--\u003e 467                 response = client.request(method=method, url=url, **kwargs)\n"}
+,{"stream_name":"stderr","time":301.713963996,"data":"    468                 if not _should_retry(response):\n"}
+,{"stream_name":"stderr","time":301.71396666,"data":"    469                     yield response\n"}
+,{"stream_name":"stderr","time":301.713969308,"data":"\n"}
+,{"stream_name":"stderr","time":301.713972202,"data":"/usr/local/lib/python3.12/dist-packages/httpx/_client.py in request(self, method, url, content, data, files, json, params, headers, cookies, auth, follow_redirects, timeout, extensions)\n"}
+,{"stream_name":"stderr","time":301.713975266,"data":"    823             extensions=extensions,\n"}
+,{"stream_name":"stderr","time":301.71397798,"data":"    824         )\n"}
+,{"stream_name":"stderr","time":301.713980591,"data":"--\u003e 825         return self.send(request, auth=auth, follow_redirects=follow_redirects)\n"}
+,{"stream_name":"stderr","time":301.713983439,"data":"    826 \n"}
+,{"stream_name":"stderr","time":301.713986003,"data":"    827     @contextmanager\n"}
+,{"stream_name":"stderr","time":301.713988705,"data":"\n"}
+,{"stream_name":"stderr","time":301.713991228,"data":"/usr/local/lib/python3.12/dist-packages/httpx/_client.py in send(self, request, stream, auth, follow_redirects)\n"}
+,{"stream_name":"stderr","time":301.713994026,"data":"    899         \"\"\"\n"}
+,{"stream_name":"stderr","time":301.713999311,"data":"    900         if self._state == ClientState.CLOSED:\n"}
+,{"stream_name":"stderr","time":301.714002048,"data":"--\u003e 901             raise RuntimeError(\"Cannot send a request, as the client has been closed.\")\n"}
+,{"stream_name":"stderr","time":301.714004918,"data":"    902 \n"}
+,{"stream_name":"stderr","time":301.714007456,"data":"    903         self._state = ClientState.OPENED\n"}
+,{"stream_name":"stderr","time":301.714010106,"data":"\n"}
+,{"stream_name":"stderr","time":301.714012639,"data":"RuntimeError: Cannot send a request, as the client has been closed.\n"}
+,{"stream_name":"stderr","time":301.714015343,"data":"\n"}
+,{"stream_name":"stderr","time":303.789253337,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":303.789290713,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":303.933515037,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":303.933541742,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":304.618175417,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":304.93480814,"data":"[NbConvertApp] Writing 120687 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":307.381812033,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":308.417962366,"data":"[NbConvertApp] Writing 597557 bytes to __results__.html\n"}
+]

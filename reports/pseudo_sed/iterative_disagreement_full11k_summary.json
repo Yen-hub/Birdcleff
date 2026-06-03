@@ -1,0 +1,12 @@
+{
+  "rows": 90168,
+  "windows": 11526,
+  "labels": 212,
+  "hard_rows": 4198,
+  "hard_windows": 3652,
+  "true_rows": 7507,
+  "teacher_path": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1\\submission_protossm.csv",
+  "reference_path": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1\\submission_sed.csv",
+  "rule_name": "proto_vs_sed_disagreement_v1",
+  "out": "reports\\pseudo_sed\\iterative_disagreement_full11k.csv"
+}

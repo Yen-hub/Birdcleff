@@ -1,0 +1,12 @@
+{
+  "rows": 10,
+  "windows": 10,
+  "labels": 2,
+  "hard_rows": 10,
+  "hard_windows": 10,
+  "true_rows": 10,
+  "teacher_path": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1\\submission_protossm.csv",
+  "reference_path": "reports\\proto_sed_anchor_tuning\\best_proto_sed_rank_anchor.csv",
+  "rule_name": "proto_vs_rank_hard_v1",
+  "out": "reports\\pseudo_sed\\iterative_disagreement_hard739.csv"
+}

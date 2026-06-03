@@ -1,0 +1,61 @@
+[{"stream_name":"stderr","time":71.28937524,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":71.289456229,"data":"bigframes 2.35.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":71.289461696,"data":"google-adk 1.25.1 requires google-cloud-bigquery-storage\u003e=2.0.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":71.289464689,"data":"google-cloud-videointelligence 2.18.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289469193,"data":"google-cloud-vision 3.12.1 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289472011,"data":"grpc-google-iam-v1 0.14.3 requires protobuf!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289474564,"data":"google-cloud-language 2.19.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289477174,"data":"google-cloud-spanner 3.63.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289497722,"data":"google-cloud-aiplatform 1.138.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289501257,"data":"google-cloud-resource-manager 1.16.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289503899,"data":"google-cloud-firestore 2.23.0 requires protobuf!=3.20.0,!=3.20.1,!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0dev,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289506697,"data":"google-cloud-translate 3.24.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289510928,"data":"google-cloud-bigquery-connection 1.20.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289513575,"data":"google-cloud-logging 3.13.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289516228,"data":"google-ai-generativelanguage 0.6.15 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c6.0.0dev,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289518849,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289521351,"data":"google-cloud-trace 1.18.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.28952416,"data":"google-cloud-functions 1.22.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289532241,"data":"googleapis-common-protos 1.72.0 requires protobuf!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289535068,"data":"google-cloud-secret-manager 2.26.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289537791,"data":"google-cloud-discoveryengine 0.13.12 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289540422,"data":"google-cloud-datastore 2.23.0 requires protobuf!=3.20.0,!=3.20.1,!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289543104,"data":"google-cloud-pubsub 2.35.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289545677,"data":"wandb 0.25.0 requires protobuf!=4.21.0,!=5.28.0,\u003c7,\u003e=3.19.0; python_version \u003e \"3.9\" and sys_platform == \"linux\", but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289548647,"data":"tensorflow 2.19.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c6.0.0dev,\u003e=3.20.3, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.28959349,"data":"google-cloud-appengine-logging 1.8.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289596411,"data":"google-cloud-bigtable 2.35.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289599101,"data":"google-cloud-dataproc 5.25.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289601926,"data":"google-cloud-speech 2.36.1 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289604567,"data":"google-cloud-monitoring 2.29.1 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289607271,"data":"proto-plus 1.27.1 requires protobuf\u003c7.0.0,\u003e=3.19.0, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289609853,"data":"google-api-core 2.30.0 requires protobuf\u003c7.0.0,\u003e=4.25.8, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289612631,"data":"opentelemetry-proto 1.38.0 requires protobuf\u003c7.0,\u003e=5.0, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289615265,"data":"grpcio-status 1.71.2 requires protobuf\u003c6.0dev,\u003e=5.26.1, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289617962,"data":"google-cloud-audit-log 0.4.0 requires protobuf!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":71.289624166,"data":"google-cloud-iam 2.21.0 requires protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,\u003c7.0.0,\u003e=3.20.2, but you have protobuf 7.34.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":92.431593173,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":92.431637717,"data":"  File \"/kaggle/src/script.py\", line 153, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":92.431643831,"data":"    main()\n"}
+,{"stream_name":"stderr","time":92.431648207,"data":"  File \"/kaggle/src/script.py\", line 104, in main\n"}
+,{"stream_name":"stderr","time":92.431652729,"data":"    waveform = load_audio(path, PERCH_SAMPLE_RATE)\n"}
+,{"stream_name":"stderr","time":92.431657153,"data":"               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":92.431661954,"data":"  File \"/kaggle/input/datasets/markpeng/birdclef2026-public-embedding-teacher-onnx/repo/birdclef26/audio.py\", line 14, in load_audio\n"}
+,{"stream_name":"stderr","time":92.434577094,"data":"    waveform, source_rate = sf.read(str(path), always_2d=True, dtype=\"float32\")\n"}
+,{"stream_name":"stderr","time":92.43465316,"data":"                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":92.434658598,"data":"  File \"/usr/local/lib/python3.12/dist-packages/soundfile.py\", line 305, in read\n"}
+,{"stream_name":"stderr","time":92.434663337,"data":"    with SoundFile(file, 'r', samplerate, channels,\n"}
+,{"stream_name":"stderr","time":92.434667757,"data":"         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":92.434672036,"data":"  File \"/usr/local/lib/python3.12/dist-packages/soundfile.py\", line 690, in __init__\n"}
+,{"stream_name":"stderr","time":92.434676603,"data":"    self._file = self._open(file, mode_int, closefd)\n"}
+,{"stream_name":"stderr","time":92.434680965,"data":"                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":92.434685294,"data":"  File \"/usr/local/lib/python3.12/dist-packages/soundfile.py\", line 1265, in _open\n"}
+,{"stream_name":"stderr","time":92.434689689,"data":"    raise LibsndfileError(err, prefix=\"Error opening {0!r}: \".format(self.name))\n"}
+,{"stream_name":"stderr","time":92.434694621,"data":"soundfile.LibsndfileError: Error opening '/kaggle/input/competitions/birdclef-2026/test_soundscapes/BC2026_Test_0001_S05_20250227_010002.ogg': System error.\n"}
+,{"stream_name":"stderr","time":95.803966712,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":95.804007418,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":96.158600389,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":96.158636223,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":96.995447781,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":98.70317733,"data":"[NbConvertApp] Writing 307885 bytes to __results__.html\n"}
+]

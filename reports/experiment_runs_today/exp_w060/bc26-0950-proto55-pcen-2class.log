@@ -1,0 +1,375 @@
+[{"stream_name":"stderr","time":10.301961409,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.302019108,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.302025812,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.302029923,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.19212529,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.192164053,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.192170205,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.192174758,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.580474832,"data":"Active models: ['yukiZ_Perch_ProtoSSM_ResSSM', 'Karnakbayev_PowerOptimization_TaxRank']\n"}
+,{"stream_name":"stdout","time":14.580514202,"data":"Submission files: ['subm_yukiz_perch_proto_res.csv', 'subm_karnakbayev_poweropt_taxrank.csv']\n"}
+,{"stream_name":"stdout","time":14.580520425,"data":"Weights: [0.0305, 0.9695] sum= 1.0\n"}
+,{"stream_name":"stdout","time":14.580525168,"data":"Run SED once: True\n"}
+,{"stream_name":"stdout","time":14.580529625,"data":"PowerOptimization knobs: {'prior_lambda': 0.65, 'file_confidence_power': 0.4, 'rank_aware_power': 0.65, 'delta_smooth_alpha': 0.2, 'correction_grid': [0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4], 'taxonomy_genus_alpha': 0.15, 'taxonomy_class_alpha': 0.05}\n"}
+,{"stream_name":"stdout","time":79.798937873,"data":"Installing bundled wheel: /kaggle/input/datasets/rishikeshjani/perch-onnx-for-birdclef-2026/onnxruntime-1.24.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stderr","time":89.116966449,"data":"2026-06-02 10:20:44.398548: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n"}
+,{"stream_name":"stderr","time":89.117015273,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":89.117022187,"data":"E0000 00:00:1780395644.742141      16 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n"}
+,{"stream_name":"stderr","time":89.117027714,"data":"E0000 00:00:1780395644.848714      16 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n"}
+,{"stream_name":"stderr","time":89.117032994,"data":"W0000 00:00:1780395645.628040      16 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":89.117038031,"data":"W0000 00:00:1780395645.628101      16 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":89.117043107,"data":"W0000 00:00:1780395645.628105      16 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":89.117048571,"data":"W0000 00:00:1780395645.628108      16 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stdout","time":89.120052037,"data":"ONNX Runtime available\n"}
+,{"stream_name":"stderr","time":89.324204457,"data":"2026-06-02 10:20:44.398548: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n"}
+,{"stream_name":"stderr","time":89.324238998,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":89.324245587,"data":"E0000 00:00:1780395644.742141      16 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n"}
+,{"stream_name":"stderr","time":89.324250469,"data":"E0000 00:00:1780395644.848714      16 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n"}
+,{"stream_name":"stderr","time":89.324255,"data":"W0000 00:00:1780395645.628040      16 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":89.324259768,"data":"W0000 00:00:1780395645.628101      16 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":89.324264237,"data":"W0000 00:00:1780395645.628105      16 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":89.324268591,"data":"W0000 00:00:1780395645.628108      16 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":89.324273269,"data":"\n"}
+,{"stream_name":"stderr","time":89.324275899,"data":"2026-06-02 10:20:44.398548: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n"}
+,{"stream_name":"stderr","time":89.324278964,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":89.324287987,"data":"E0000 00:00:1780395644.742141      16 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n"}
+,{"stream_name":"stderr","time":89.324291127,"data":"E0000 00:00:1780395644.848714      16 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n"}
+,{"stream_name":"stderr","time":89.324295279,"data":"W0000 00:00:1780395645.628040      16 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":89.324298207,"data":"W0000 00:00:1780395645.628101      16 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":89.324301105,"data":"W0000 00:00:1780395645.628105      16 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":89.324303904,"data":"W0000 00:00:1780395645.628108      16 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stdout","time":125.958755339,"data":"MODE = submit\n"}
+,{"stream_name":"stdout","time":131.524163523,"data":"Using competition data: /kaggle/input/competitions/birdclef-2026\n"}
+,{"stream_name":"stdout","time":131.524348358,"data":"TensorFlow: 2.19.0\n"}
+,{"stream_name":"stdout","time":131.524357574,"data":"PyTorch: 2.10.0+cpu\n"}
+,{"stream_name":"stdout","time":131.52436184,"data":"Competition dir exists: True\n"}
+,{"stream_name":"stdout","time":131.524367081,"data":"Model dir exists: True\n"}
+,{"stream_name":"stdout","time":131.524372722,"data":"V17 CFG: d_model=256, n_ssm_layers=3\n"}
+,{"stream_name":"stdout","time":131.524378562,"data":"{\n"}
+,{"stream_name":"stdout","time":131.524385143,"data":"  \"mode\": \"submit\",\n"}
+,{"stream_name":"stdout","time":131.524390969,"data":"  \"verbose\": false,\n"}
+,{"stream_name":"stdout","time":131.524396326,"data":"  \"run_oof_baseline\": false,\n"}
+,{"stream_name":"stdout","time":131.52440162,"data":"  \"run_probe_check\": false,\n"}
+,{"stream_name":"stdout","time":131.524406774,"data":"  \"run_probe_grid\": false,\n"}
+,{"stream_name":"stdout","time":131.524412058,"data":"  \"batch_files\": 16,\n"}
+,{"stream_name":"stdout","time":131.524417501,"data":"  \"proxy_reduce_grid\": [\n"}
+,{"stream_name":"stdout","time":131.524422805,"data":"    \"max\",\n"}
+,{"stream_name":"stdout","time":131.524428029,"data":"    \"mean\"\n"}
+,{"stream_name":"stdout","time":131.524433268,"data":"  ],\n"}
+,{"stream_name":"stdout","time":131.524438224,"data":"  \"proxy_reduce\": \"max\",\n"}
+,{"stream_name":"stdout","time":131.524443147,"data":"  \"run_proxy_reduce_grid\": false,\n"}
+,{"stream_name":"stdout","time":131.524446467,"data":"  \"dryrun_n_files\": 20,\n"}
+,{"stream_name":"stdout","time":131.524449587,"data":"  \"require_full_cache_in_submit\": false,\n"}
+,{"stream_name":"stdout","time":131.524453234,"data":"  \"full_cache_input_dir\": \"/kaggle/input/perch-meta\",\n"}
+,{"stream_name":"stdout","time":131.524457187,"data":"  \"full_cache_work_dir\": \"/kaggle/working/perch_cache\",\n"}
+,{"stream_name":"stdout","time":131.524462579,"data":"  \"best_fusion\": {\n"}
+,{"stream_name":"stdout","time":131.524468018,"data":"    \"lambda_event\": 0.4,\n"}
+,{"stream_name":"stdout","time":131.524473119,"data":"    \"lambda_texture\": 1.0,\n"}
+,{"stream_name":"stdout","time":131.524478615,"data":"    \"lambda_proxy_texture\": 0.8,\n"}
+,{"stream_name":"stdout","time":131.52448411,"data":"    \"smooth_texture\": 0.35,\n"}
+,{"stream_name":"stdout","time":131.524489415,"data":"    \"smooth_event\": 0.15\n"}
+,{"stream_name":"stdout","time":131.524494697,"data":"  },\n"}
+,{"stream_name":"stdout","time":131.524499738,"data":"  \"proto_ssm\": {\n"}
+,{"stream_name":"stdout","time":131.524504907,"data":"    \"d_model\": 256,\n"}
+,{"stream_name":"stdout","time":131.524510087,"data":"    \"d_state\": 16,\n"}
+,{"stream_name":"stdout","time":131.524515047,"data":"    \"n_ssm_layers\": 3,\n"}
+,{"stream_name":"stdout","time":131.524520171,"data":"    \"dropout\": 0.15,\n"}
+,{"stream_name":"stdout","time":131.524525196,"data":"    \"n_prototypes\": 1,\n"}
+,{"stream_name":"stdout","time":131.524530223,"data":"    \"n_sites\": 20,\n"}
+,{"stream_name":"stdout","time":131.524564696,"data":"    \"meta_dim\": 16,\n"}
+,{"stream_name":"stdout","time":131.524572818,"data":"    \"use_cross_attn\": true,\n"}
+,{"stream_name":"stdout","time":131.524578146,"data":"    \"cross_attn_heads\": 4\n"}
+,{"stream_name":"stdout","time":131.524583489,"data":"  },\n"}
+,{"stream_name":"stdout","time":131.524592339,"data":"  \"proto_ssm_train\": {\n"}
+,{"stream_name":"stdout","time":131.52459757,"data":"    \"n_epochs\": 40,\n"}
+,{"stream_name":"stdout","time":131.524622258,"data":"    \"lr\": 0.001,\n"}
+,{"stream_name":"stdout","time":131.524626945,"data":"    \"weight_decay\": 0.002,\n"}
+,{"stream_name":"stdout","time":131.524631055,"data":"    \"val_ratio\": 0.15,\n"}
+,{"stream_name":"stdout","time":131.52463549,"data":"    \"patience\": 8,\n"}
+,{"stream_name":"stdout","time":131.52463943,"data":"    \"pos_weight_cap\": 30.0,\n"}
+,{"stream_name":"stdout","time":131.524643345,"data":"    \"distill_weight\": 0.1,\n"}
+,{"stream_name":"stdout","time":131.524647252,"data":"    \"proto_margin\": 0.1,\n"}
+,{"stream_name":"stdout","time":131.524651186,"data":"    \"label_smoothing\": 0.02,\n"}
+,{"stream_name":"stdout","time":131.524655143,"data":"    \"oof_n_splits\": 3,\n"}
+,{"stream_name":"stdout","time":131.524659696,"data":"    \"mixup_alpha\": 0.3,\n"}
+,{"stream_name":"stdout","time":131.524663345,"data":"    \"focal_gamma\": 2.0,\n"}
+,{"stream_name":"stdout","time":131.524667386,"data":"    \"swa_start_frac\": 0.7,\n"}
+,{"stream_name":"stdout","time":131.524671438,"data":"    \"swa_lr\": 0.0005\n"}
+,{"stream_name":"stdout","time":131.524675506,"data":"  },\n"}
+,{"stream_name":"stdout","time":131.524679197,"data":"  \"frozen_best_probe\": {\n"}
+,{"stream_name":"stdout","time":131.524683129,"data":"    \"pca_dim\": 64,\n"}
+,{"stream_name":"stdout","time":131.524687162,"data":"    \"min_pos\": 8,\n"}
+,{"stream_name":"stdout","time":131.524691254,"data":"    \"C\": 0.5,\n"}
+,{"stream_name":"stdout","time":131.524695254,"data":"    \"alpha\": 0.4\n"}
+,{"stream_name":"stdout","time":131.524699314,"data":"  },\n"}
+,{"stream_name":"stdout","time":131.524702946,"data":"  \"residual_ssm\": {\n"}
+,{"stream_name":"stdout","time":131.524706856,"data":"    \"d_model\": 64,\n"}
+,{"stream_name":"stdout","time":131.524710874,"data":"    \"d_state\": 8,\n"}
+,{"stream_name":"stdout","time":131.524714782,"data":"    \"n_ssm_layers\": 1,\n"}
+,{"stream_name":"stdout","time":131.524718976,"data":"    \"dropout\": 0.1,\n"}
+,{"stream_name":"stdout","time":131.52472292,"data":"    \"correction_weight\": 0.3,\n"}
+,{"stream_name":"stdout","time":131.524726747,"data":"    \"n_epochs\": 30,\n"}
+,{"stream_name":"stdout","time":131.524730741,"data":"    \"lr\": 0.001,\n"}
+,{"stream_name":"stdout","time":131.524733429,"data":"    \"patience\": 8\n"}
+,{"stream_name":"stdout","time":131.524737119,"data":"  },\n"}
+,{"stream_name":"stdout","time":131.524740514,"data":"  \"temperature\": {\n"}
+,{"stream_name":"stdout","time":131.52474438,"data":"    \"aves\": 1.1,\n"}
+,{"stream_name":"stdout","time":131.524748683,"data":"    \"texture\": 0.95\n"}
+,{"stream_name":"stdout","time":131.524752886,"data":"  },\n"}
+,{"stream_name":"stdout","time":131.524756725,"data":"  \"file_level_top_k\": 2,\n"}
+,{"stream_name":"stdout","time":131.524761096,"data":"  \"tta_shifts\": [\n"}
+,{"stream_name":"stdout","time":131.524765158,"data":"    0,\n"}
+,{"stream_name":"stdout","time":131.524768957,"data":"    1,\n"}
+,{"stream_name":"stdout","time":131.52477268,"data":"    -1\n"}
+,{"stream_name":"stdout","time":131.524776477,"data":"  ],\n"}
+,{"stream_name":"stdout","time":131.524780481,"data":"  \"rank_aware_scale\": true,\n"}
+,{"stream_name":"stdout","time":131.524784555,"data":"  \"rank_aware_power\": 0.5,\n"}
+,{"stream_name":"stdout","time":131.524788493,"data":"  \"delta_shift_alpha\": 0.15,\n"}
+,{"stream_name":"stdout","time":131.524792528,"data":"  \"threshold_grid\": [\n"}
+,{"stream_name":"stdout","time":131.524796469,"data":"    0.3,\n"}
+,{"stream_name":"stdout","time":131.52482785,"data":"    0.4,\n"}
+,{"stream_name":"stdout","time":131.524832252,"data":"    0.5,\n"}
+,{"stream_name":"stdout","time":131.524836082,"data":"    0.6,\n"}
+,{"stream_name":"stdout","time":131.524839995,"data":"    0.7\n"}
+,{"stream_name":"stdout","time":131.524843925,"data":"  ],\n"}
+,{"stream_name":"stdout","time":131.524847642,"data":"  \"probe_backend\": \"mlp\",\n"}
+,{"stream_name":"stdout","time":131.524851714,"data":"  \"mlp_params\": {\n"}
+,{"stream_name":"stdout","time":131.524855704,"data":"    \"hidden_layer_sizes\": [\n"}
+,{"stream_name":"stdout","time":131.524859794,"data":"      128\n"}
+,{"stream_name":"stdout","time":131.524863922,"data":"    ],\n"}
+,{"stream_name":"stdout","time":131.524871228,"data":"    \"activation\": \"relu\",\n"}
+,{"stream_name":"stdout","time":131.524875464,"data":"    \"max_iter\": 300,\n"}
+,{"stream_name":"stdout","time":131.524879482,"data":"    \"early_stopping\": true,\n"}
+,{"stream_name":"stdout","time":131.524883394,"data":"    \"validation_fraction\": 0.15,\n"}
+,{"stream_name":"stdout","time":131.52488743,"data":"    \"n_iter_no_change\": 15,\n"}
+,{"stream_name":"stdout","time":131.524891417,"data":"    \"random_state\": 42,\n"}
+,{"stream_name":"stdout","time":131.524895306,"data":"    \"learning_rate_init\": 0.001,\n"}
+,{"stream_name":"stdout","time":131.524899579,"data":"    \"alpha\": 0.01\n"}
+,{"stream_name":"stdout","time":131.5249036,"data":"  }\n"}
+,{"stream_name":"stdout","time":131.524907558,"data":"}\n"}
+,{"stream_name":"stdout","time":131.524911454,"data":"✅ V18 CFG loaded\n"}
+,{"stream_name":"stdout","time":131.524915839,"data":"✅ Cosine Restart Scheduler defined\n"}
+,{"stream_name":"stdout","time":131.52491843,"data":"✅ Mixup+CutMix defined\n"}
+,{"stream_name":"stdout","time":131.524921498,"data":"✅ Species Focal Loss defined\n"}
+,{"stream_name":"stdout","time":131.829492889,"data":"sc_clean: (739, 14)\n"}
+,{"stream_name":"stdout","time":131.829554042,"data":"Y_SC: (739, 234) uint8\n"}
+,{"stream_name":"stdout","time":131.829570738,"data":"Full files: 59\n"}
+,{"stream_name":"stdout","time":131.829575966,"data":"Trusted full windows: 708\n"}
+,{"stream_name":"stdout","time":131.829579949,"data":"Active classes in full windows: 71\n"}
+,{"stream_name":"stdout","time":131.829583932,"data":"✅ Class weights built\n"}
+,{"stream_name":"stdout","time":131.82958907,"data":"✅ Calibration + Threshold function defined\n"}
+,{"stream_name":"stdout","time":131.829592933,"data":"✅ Ensemble Weight Sweep defined\n"}
+,{"stream_name":"stdout","time":170.554816377,"data":"Perch ONNX candidates for **/perch_v2_no_dft*.onnx : ['/kaggle/input/datasets/tuckerarrants/perch-v2-no-dft-onnx/perch_v2_no_dft.onnx']\n"}
+,{"stream_name":"stdout","time":170.554857549,"data":"Using ONNX Perch: /kaggle/input/datasets/tuckerarrants/perch-v2-no-dft-onnx/perch_v2_no_dft.onnx\n"}
+,{"stream_name":"stdout","time":170.805744365,"data":"Proxy targets by class: {'Insecta': 0, 'Aves': 0, 'Amphibia': 3}\n"}
+,{"stream_name":"stdout","time":170.805801825,"data":"Mapped classes: 203 / 234\n"}
+,{"stream_name":"stdout","time":170.805814554,"data":"Unmapped classes: 31\n"}
+,{"stream_name":"stdout","time":170.805819775,"data":"Selected frog proxy targets: ['1491113', '1595929', '25073']\n"}
+,{"stream_name":"stdout","time":170.805825319,"data":"Active texture classes: 42\n"}
+,{"stream_name":"stdout","time":170.805830619,"data":"Selected proxy active texture: 2\n"}
+,{"stream_name":"stdout","time":170.805836124,"data":"Prior-only active texture: 25\n"}
+,{"stream_name":"stdout","time":170.805861627,"data":"Prior-only active event: 2\n"}
+,{"stream_name":"stdout","time":170.805865521,"data":"V17 utilities defined: focal_bce_with_logits, file_level_confidence_scale, temporal_shift_tta,\n"}
+,{"stream_name":"stdout","time":170.805869672,"data":"  rank_aware_scaling, delta_shift_smooth, optimize_per_class_thresholds, apply_per_class_thresholds\n"}
+,{"stream_name":"stdout","time":214.326272843,"data":"Loading cached full-file Perch outputs from:\n"}
+,{"stream_name":"stdout","time":214.326314659,"data":"   /kaggle/input/datasets/jaejohn/perch-meta/full_perch_meta.parquet\n"}
+,{"stream_name":"stdout","time":214.326322754,"data":"   /kaggle/input/datasets/jaejohn/perch-meta/full_perch_arrays.npz\n"}
+,{"stream_name":"stdout","time":214.507724468,"data":"Loaded cache arrays: scores_full_raw (708, 234) emb_full (708, 1536)\n"}
+,{"stream_name":"stdout","time":214.507762447,"data":"meta_full: (708, 5)\n"}
+,{"stream_name":"stdout","time":214.507767217,"data":"scores_full_raw: (708, 234) float32\n"}
+,{"stream_name":"stdout","time":214.507771122,"data":"emb_full: (708, 1536) float32\n"}
+,{"stream_name":"stdout","time":214.507774456,"data":"Y_FULL: (708, 234) uint8\n"}
+,{"stream_name":"stdout","time":214.507777869,"data":"[Opsi 3] Using default proxy_reduce='max' (submit mode or no cache)\n"}
+,{"stream_name":"stdout","time":281.459433707,"data":"Using external OOF meta cache: /kaggle/input/datasets/hideyukizushi/sgkfk-202604041716/perch_cache/full_oof_meta_features.npz\n"}
+,{"stream_name":"stdout","time":281.459477876,"data":"Loading cached OOF meta-features from: /kaggle/input/datasets/hideyukizushi/sgkfk-202604041716/perch_cache/full_oof_meta_features.npz\n"}
+,{"stream_name":"stdout","time":281.459482951,"data":"ProtoSSMv4 architecture defined (with cross-attention).\n"}
+,{"stream_name":"stdout","time":281.459486652,"data":"Parameter count: 3,531,445\n"}
+,{"stream_name":"stdout","time":332.619189264,"data":"ProtoSSM weights: /kaggle/input/datasets/hideyukizushi/sgkfk-202604041716/train_proto_ssm_single/models/proto_ssm_best.pt\n"}
+,{"stream_name":"stdout","time":332.619235264,"data":"ProtoSSM v4 training functions defined (with mixup, focal loss, SWA, TTA).\n"}
+,{"stream_name":"stdout","time":332.619242376,"data":"Using frozen BEST_PROBE in submit mode:\n"}
+,{"stream_name":"stdout","time":332.619248098,"data":"{'pca_dim': 128, 'min_pos': 5, 'C': 0.75, 'alpha': 0.45}\n"}
+,{"stream_name":"stdout","time":332.619254129,"data":"Final BEST_PROBE = {'pca_dim': 128, 'min_pos': 5, 'C': 0.75, 'alpha': 0.45}\n"}
+,{"stream_name":"stdout","time":332.619260387,"data":"Built final prior tables for inference.\n"}
+,{"stream_name":"stdout","time":332.619266345,"data":"OOF baseline AUC used for stacker training: 0.7999212856838273\n"}
+,{"stream_name":"stdout","time":333.539849039,"data":"emb_full: (708, 1536)\n"}
+,{"stream_name":"stdout","time":333.539883328,"data":"Z_FULL: (708, 128)\n"}
+,{"stream_name":"stdout","time":333.539887949,"data":"Explained variance ratio sum: 0.89977837\n"}
+,{"stream_name":"stdout","time":333.539891988,"data":"Reshaped to file-level: emb=(59, 12, 1536), logits=(59, 12, 234), labels=(59, 12, 234)\n"}
+,{"stream_name":"stdout","time":333.539897108,"data":"Files: 59\n"}
+,{"stream_name":"stdout","time":333.539901536,"data":"Taxonomic groups: 5\n"}
+,{"stream_name":"stdout","time":333.539905962,"data":"Sites mapped: 9 (capped to 20)\n"}
+,{"stream_name":"stdout","time":333.539911492,"data":"Submit mode: skipping OOF cross-validation\n"}
+,{"stream_name":"stdout","time":333.807177269,"data":"\n"}
+,{"stream_name":"stdout","time":333.807308511,"data":"ProtoSSM v4 parameters: 5,776,250\n"}
+,{"stream_name":"stdout","time":333.807334231,"data":"────────────────────────────────────────────────────────\n"}
+,{"stream_name":"stdout","time":333.807341271,"data":"──▶▶▶ProtoSSM Train...:\n"}
+,{"stream_name":"stdout","time":333.807345554,"data":"────────────────────────────────────────────────────────\n"}
+,{"stream_name":"stdout","time":333.807350316,"data":"────────────────────────────────────────────────────────\n"}
+,{"stream_name":"stdout","time":333.807354947,"data":"──▶▶▶ProtoSSM Load Model(TrainSkip)...:\n"}
+,{"stream_name":"stdout","time":333.807359353,"data":"────────────────────────────────────────────────────────\n"}
+,{"stream_name":"stdout","time":334.414639118,"data":"▶ [Load] Loaded pre-trained ProtoSSM from /kaggle/input/datasets/hideyukizushi/sgkfk-202604041716/train_proto_ssm_single/models/proto_ssm_best.pt\n"}
+,{"stream_name":"stdout","time":334.414677971,"data":"Final model training time: 0.6s\n"}
+,{"stream_name":"stdout","time":334.414683043,"data":"Fusion alpha: mean=0.5009 min=0.4931 max=0.5069\n"}
+,{"stream_name":"stdout","time":372.74492556,"data":"MLP probes trained: 58\n"}
+,{"stream_name":"stdout","time":372.744961462,"data":"\n"}
+,{"stream_name":"stdout","time":372.744967399,"data":"Using default ensemble weight: ProtoSSM=0.50\n"}
+,{"stream_name":"stdout","time":402.178128616,"data":"ResidualSSM weights: /kaggle/input/datasets/hideyukizushi/sgkfk-202604041716/ResidualSSM/models/residual_ssm_best.pt\n"}
+,{"stream_name":"stdout","time":402.178292144,"data":"Wall time: 4.5 min\n"}
+,{"stream_name":"stdout","time":402.178297761,"data":"Loading pretrained ResidualSSM...\n"}
+,{"stream_name":"stdout","time":402.178301407,"data":"▶ [Load] Loaded ResidualSSM from /kaggle/input/datasets/hideyukizushi/sgkfk-202604041716/ResidualSSM/models/residual_ssm_best.pt\n"}
+,{"stream_name":"stdout","time":402.178305834,"data":"Skipping train diagnostics in submit mode.\n"}
+,{"stream_name":"stdout","time":402.178309446,"data":"Hidden test not mounted. Dry-run on first 20 train soundscapes.\n"}
+,{"stream_name":"stdout","time":446.629174576,"data":"proxy_reduce used for test inference: 'max'\n"}
+,{"stream_name":"stdout","time":446.629232104,"data":"meta_test: (240, 4)\n"}
+,{"stream_name":"stdout","time":446.629238177,"data":"scores_test_raw: (240, 234)\n"}
+,{"stream_name":"stdout","time":446.629243241,"data":"emb_test: (240, 1536)\n"}
+,{"stream_name":"stdout","time":446.629248455,"data":"Running TTA with shifts: [0, 1, -1, 2, -2]\n"}
+,{"stream_name":"stdout","time":447.248791812,"data":"ProtoSSM v4 test scores: (240, 234)\n"}
+,{"stream_name":"stdout","time":447.248833072,"data":"Score range: -5.963 to 5.960\n"}
+,{"stream_name":"stdout","time":447.248840253,"data":"\n"}
+,{"stream_name":"stdout","time":447.248844947,"data":"Using OOF-optimized ensemble weight: 0.50\n"}
+,{"stream_name":"stdout","time":447.248848588,"data":"\n"}
+,{"stream_name":"stdout","time":447.248851847,"data":"Residual correction: mean_abs=0.4487, max=1.0606\n"}
+,{"stream_name":"stdout","time":447.248855198,"data":"Final scores (after residual): range [-9.872, 10.227]\n"}
+,{"stream_name":"stdout","time":447.248858447,"data":"Final scores: (240, 234)\n"}
+,{"stream_name":"stdout","time":447.248861911,"data":"\n"}
+,{"stream_name":"stdout","time":447.248882117,"data":"Window position mean scores: ['-0.141', '-0.160', '-0.150', '-0.160', '-0.148', '-0.150', '-0.174', '-0.182', '-0.168', '-0.166', '-0.158', '-0.152']\n"}
+,{"stream_name":"stdout","time":447.248885741,"data":"  Aves: mean_score=0.2414 (n_classes=162)\n"}
+,{"stream_name":"stdout","time":447.248890097,"data":"  Reptilia: mean_score=-0.2099 (n_classes=1)\n"}
+,{"stream_name":"stdout","time":447.248893961,"data":"  Insecta: mean_score=-0.3723 (n_classes=28)\n"}
+,{"stream_name":"stdout","time":447.248897677,"data":"  Mammalia: mean_score=-0.6647 (n_classes=8)\n"}
+,{"stream_name":"stdout","time":447.248901598,"data":"  Amphibia: mean_score=-1.7247 (n_classes=35)\n"}
+,{"stream_name":"stdout","time":447.24890576,"data":"\n"}
+,{"stream_name":"stdout","time":447.248909709,"data":"Prototype nearest-neighbor similarity: mean=0.472, max=1.000\n"}
+,{"stream_name":"stdout","time":447.248913927,"data":"Using default per-class thresholds (0.5) for submit mode\n"}
+,{"stream_name":"stdout","time":447.248917937,"data":"\n"}
+,{"stream_name":"stdout","time":447.248921978,"data":"Per-taxon temperature: Aves=1.1, Texture=0.95\n"}
+,{"stream_name":"stdout","time":447.248926012,"data":"Applying file-level confidence scaling (top_k=2)\n"}
+,{"stream_name":"stdout","time":447.248930205,"data":"Applying rank-aware scaling (power=0.4)\n"}
+,{"stream_name":"stdout","time":447.248940252,"data":"Applying delta shift smoothing (alpha=0.2)\n"}
+,{"stream_name":"stdout","time":447.248944529,"data":"Applying per-class threshold sharpening...\n"}
+,{"stream_name":"stdout","time":447.248947792,"data":"Dry-run detected: Aligning yukiZ branch rows with sample_submission.csv\n"}
+,{"stream_name":"stdout","time":447.273179991,"data":"\n"}
+,{"stream_name":"stdout","time":447.273220329,"data":"Saved subm_yukiz_perch_proto_res.csv\n"}
+,{"stream_name":"stdout","time":447.273225438,"data":"Submission shape: (3, 235)\n"}
+,{"stream_name":"stdout","time":447.273229758,"data":"Final score range: 0.000000 to 0.999940\n"}
+,{"stream_name":"stdout","time":447.273234236,"data":"Final mean: 0.2451\n"}
+,{"stream_name":"stdout","time":447.273244591,"data":"                                    row_id   1161364    116570   1176823  \\\n"}
+,{"stream_name":"stdout","time":447.273249502,"data":"0   BC2026_Test_0001_S05_20250227_010002_5  0.049903  0.052587  0.021743   \n"}
+,{"stream_name":"stdout","time":447.273253187,"data":"1  BC2026_Test_0001_S05_20250227_010002_10  0.049903  0.052587  0.021743   \n"}
+,{"stream_name":"stdout","time":447.273260755,"data":"2  BC2026_Test_0001_S05_20250227_010002_15  0.049903  0.052587  0.021743   \n"}
+,{"stream_name":"stdout","time":447.273264588,"data":"\n"}
+,{"stream_name":"stdout","time":447.273268337,"data":"    1491113       1595929    209233     22930  \n"}
+,{"stream_name":"stdout","time":447.273272116,"data":"0  0.123515  2.081452e-08  0.255089  0.063947  \n"}
+,{"stream_name":"stdout","time":447.27327655,"data":"1  0.123515  2.081452e-08  0.255089  0.063947  \n"}
+,{"stream_name":"stdout","time":447.273280326,"data":"2  0.123515  2.081452e-08  0.255089  0.063947  \n"}
+,{"stream_name":"stdout","time":447.273284404,"data":"Saved /kaggle/working/v17_logs.json\n"}
+,{"stream_name":"stdout","time":447.27328779,"data":"Submit mode completed.\n"}
+,{"stream_name":"stdout","time":447.273291258,"data":"ProtoSSM v5 parameters: 5,776,250\n"}
+,{"stream_name":"stdout","time":447.273295072,"data":"Ensemble weight: 0.50\n"}
+,{"stream_name":"stdout","time":447.273298994,"data":"Wall time: 316.0s\n"}
+,{"stream_name":"stdout","time":447.273302881,"data":"V17 improvements: ['d_model_256', 'n_ssm_layers_3', 'cross_attention', 'mixup', 'focal_loss', 'swa', 'per_taxon_temperature', 'file_level_scaling', 'tta', 'rank_aware_scaling', 'delta_shift_smooth', 'per_class_thresholds']\n"}
+,{"stream_name":"stderr","time":447.70086261,"data":"2026-06-02 10:26:44.298476: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stdout","time":447.90188479,"data":"ONNX Runtime available\n"}
+,{"stream_name":"stdout","time":447.901923001,"data":"Global random seed set to 4\n"}
+,{"stream_name":"stdout","time":447.901928453,"data":"MODE = submit\n"}
+,{"stream_name":"stdout","time":447.901932552,"data":"Using competition data: /kaggle/input/competitions/birdclef-2026\n"}
+,{"stream_name":"stdout","time":447.901936526,"data":"CFG loaded\n"}
+,{"stream_name":"stdout","time":447.901940513,"data":"Classes: 234 | Fully-labeled files: 59\n"}
+,{"stream_name":"stdout","time":447.901944508,"data":"Full-file windows: 708 | Active classes: 71\n"}
+,{"stream_name":"stderr","time":447.90412579,"data":"2026-06-02 10:26:44.298476: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stderr","time":447.904160483,"data":"\n"}
+,{"stream_name":"stderr","time":447.904166026,"data":"2026-06-02 10:26:44.298476: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stdout","time":483.471025107,"data":"Perch ONNX candidates for **/perch_v2_no_dft*.onnx : ['/kaggle/input/datasets/tuckerarrants/perch-v2-no-dft-onnx/perch_v2_no_dft.onnx']\n"}
+,{"stream_name":"stdout","time":484.292138021,"data":"Using ONNX Perch: /kaggle/input/datasets/tuckerarrants/perch-v2-no-dft-onnx/perch_v2_no_dft.onnx\n"}
+,{"stream_name":"stdout","time":484.292179212,"data":"Mapped: 203 / 234 species have a Perch logit\n"}
+,{"stream_name":"stdout","time":484.492920748,"data":"Unmapped: 31 | Proxy: 3 | No signal: 28\n"}
+,{"stream_name":"stdout","time":484.49296155,"data":"Perch inference engine defined\n"}
+,{"stream_name":"stdout","time":484.492968396,"data":"USE_ONNX = True\n"}
+,{"stream_name":"stdout","time":484.492974528,"data":"Using Perch cache: /kaggle/input/datasets/jaejohn/perch-meta/full_perch_meta.parquet /kaggle/input/datasets/jaejohn/perch-meta/full_perch_arrays.npz\n"}
+,{"stream_name":"stdout","time":484.492980732,"data":"Using external cache: /kaggle/input/datasets/jaejohn/perch-meta\n"}
+,{"stream_name":"stdout","time":484.492986099,"data":"sc_tr: (708, 234)  emb_tr: (708, 1536)  Y_FULL_aligned: (708, 234)\n"}
+,{"stream_name":"stdout","time":484.492991639,"data":"Sequence Models defined\n"}
+,{"stream_name":"stdout","time":484.492996618,"data":"No hidden test — dry-run on 20 train files\n"}
+,{"stream_name":"stdout","time":527.657516621,"data":"Test scores: (240, 234)\n"}
+,{"stream_name":"stdout","time":541.24510862,"data":"ProtoSSM training: 13.7s\n"}
+,{"stream_name":"stdout","time":541.534960841,"data":"Embedding: (708, 1536) → PCA: (708, 64)  (variance retained: 81.47%)\n"}
+,{"stream_name":"stdout","time":557.912015255,"data":"Trained 58 MLP probes\n"}
+,{"stream_name":"stdout","time":557.912092075,"data":"[LB0.948] Per-class first-pass weights: mapped=0.60 unmapped=0.35\n"}
+,{"stream_name":"stdout","time":558.407160024,"data":"Calibrated 31 classes | Mean threshold: 0.464 | Range: [0.20, 0.50]\n"}
+,{"stream_name":"stdout","time":560.15047233,"data":"ResidualSSM training: 1.7s\n"}
+,{"stream_name":"stdout","time":560.150516129,"data":"  correction_weight=0.10  OOF macro-AUC=0.99367\n"}
+,{"stream_name":"stdout","time":560.150557886,"data":"  correction_weight=0.15  OOF macro-AUC=0.99367\n"}
+,{"stream_name":"stdout","time":560.150565912,"data":"  correction_weight=0.20  OOF macro-AUC=0.99367\n"}
+,{"stream_name":"stdout","time":560.411337421,"data":"  correction_weight=0.25  OOF macro-AUC=0.99368\n"}
+,{"stream_name":"stdout","time":560.411372406,"data":"  correction_weight=0.30  OOF macro-AUC=0.99368\n"}
+,{"stream_name":"stdout","time":560.411376382,"data":"  correction_weight=0.35  OOF macro-AUC=0.99368\n"}
+,{"stream_name":"stdout","time":560.411380007,"data":"  correction_weight=0.40  OOF macro-AUC=0.99368\n"}
+,{"stream_name":"stdout","time":560.41138332,"data":"[Tweak C] Best correction_weight=0.35  (AUC=0.99368)\n"}
+,{"stream_name":"stdout","time":560.857117942,"data":"ProtoSSM execution complete\n"}
+,{"stream_name":"stdout","time":560.857156191,"data":"Total wall time so far: 1.9 min\n"}
+,{"stream_name":"stdout","time":561.058309373,"data":"Memory freed. Ready for SED cell.\n"}
+,{"stream_name":"stdout","time":595.716371581,"data":"SED dir: /kaggle/input/datasets/tuckerarrants/bc2026-distilled-sed-public\n"}
+,{"stream_name":"stdout","time":595.716409202,"data":"SED folds loaded: ['sed_fold0.onnx', 'sed_fold1.onnx', 'sed_fold2.onnx', 'sed_fold3.onnx', 'sed_fold4.onnx']\n"}
+,{"stream_name":"stdout","time":615.312311717,"data":"SED: 1/20\n"}
+,{"stream_name":"stdout","time":659.450765239,"data":"SED: 20/20\n"}
+,{"stream_name":"stdout","time":659.450821682,"data":"Distilled SED Processing Complete. Shape: (240, 235)\n"}
+,{"stream_name":"stdout","time":659.450827873,"data":"Executing xSED rank blend (0.5500 Proto / 0.4500 SED)\n"}
+,{"stream_name":"stdout","time":659.450832953,"data":"Sonotype mirroring applied to 10 columns.\n"}
+,{"stream_name":"stdout","time":659.450837826,"data":"Adaptive thresholding applied to 44 rare species.\n"}
+,{"stream_name":"stdout","time":659.450842446,"data":"Dry-run detected: Aligning rows with sample_submission.csv\n"}
+,{"stream_name":"stdout","time":659.459140564,"data":"Blend and post-processing complete. Saved subm_karnakbayev_poweropt_taxrank.csv shape=(3, 235)\n"}
+,{"stream_name":"stdout","time":659.459183591,"data":"Ready for submission!\n"}
+,{"stream_name":"stdout","time":659.512120278,"data":"subm_karnakbayev_poweropt_taxrank.csv passed basic diagnostics.\n"}
+,{"stream_name":"stdout","time":659.512158916,"data":"Ensemble: ['Karnakbayev_PowerOptimization_Core'],   LB: ['0.948'],   weights: [1.0]\n"}
+,{"stream_name":"stdout","time":659.512166056,"data":"Wrote subm_karnakbayev_poweropt_taxrank.csv: rows=3, cols=235, min=0.478008, max=0.560239\n"}
+,{"stream_name":"stdout","time":660.01214701,"data":"Ensemble: ['yukiZ_Perch_ProtoSSM_ResSSM', 'Karnakbayev_PowerOptimization_TaxRank'],   LB: ['0.928', '0.949'],   weights: [0.0305, 0.9695]\n"}
+,{"stream_name":"stdout","time":660.012185555,"data":"{'taxonomy_path': '/kaggle/input/competitions/birdclef-2026/taxonomy.csv', 'genus_groups_used': 29, 'class_groups_used': 4, 'genus_alpha': 0.15, 'class_alpha': 0.05}\n"}
+,{"stream_name":"stdout","time":660.012193506,"data":"Wrote submission.csv: rows=3, cols=235, min=0.463795, max=0.535006\n"}
+,{"stream_name":"stderr","time":661.84686129,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stdout","time":661.849388418,"data":"No test soundscapes visible; BirdNET dry-run files=1\n"}
+,{"stream_name":"stdout","time":661.84943696,"data":"BirdNET model: /kaggle/input/models/shadiakiki1/birdnet-analyzer/tflite/birdnet_global_6k_v2.4_model_fp32-1/3/BirdNET_GLOBAL_6K_V2.4_Model_FP32.tflite\n"}
+,{"stream_name":"stdout","time":661.849442,"data":"BirdNET labels: /kaggle/input/models/shadiakiki1/birdnet-analyzer/tflite/birdnet_global_6k_v2.4_model_fp32-1/3/BirdNET_GLOBAL_6K_V2.4_Labels.txt\n"}
+,{"stream_name":"stdout","time":661.982220215,"data":"BirdNET mapping: 157 direct labels, 4 genus proxies\n"}
+,{"stream_name":"stderr","time":661.983278848,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stderr","time":661.983310434,"data":"\n"}
+,{"stream_name":"stderr","time":661.983315763,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stdout","time":663.242841883,"data":"BirdNET dry-run row projection applied. sample_rows=3, sidecar_rows=12\n"}
+,{"stream_name":"stdout","time":663.24288256,"data":" mapped_weight_cap  unmapped_weight_cap  effective_scale  effective_mapped_weight  effective_unmapped_weight  covered_classes  mapped_aves_classes  unmapped_aves_classes  non_bird_covered_classes  active_fraction  top3_overlap  top10_overlap   ok  D_total  D_mapped  D_unmapped  D_non_bird\n"}
+,{"stream_name":"stdout","time":663.242890074,"data":"             0.015                 0.06              1.0                    0.015                       0.06                3                    3                      0                         0         0.004274      0.888889       0.966667 True 0.000014  0.001111         0.0         0.0\n"}
+,{"stream_name":"stdout","time":663.24289527,"data":"Wrote submission.csv: rows=3, cols=235, min=0.661667, max=0.671667\n"}
+,{"stream_name":"stdout","time":663.242902143,"data":"Applied BirdNET sidecar: {'mapped_weight_cap': 0.015, 'unmapped_weight_cap': 0.06, 'effective_scale': 1.0, 'effective_mapped_weight': 0.015, 'effective_unmapped_weight': 0.06, 'covered_classes': 3, 'mapped_aves_classes': 3, 'unmapped_aves_classes': 0, 'non_bird_covered_classes': 0, 'active_fraction': 0.004273504273504274, 'top3_overlap': 0.8888888888888888, 'top10_overlap': 0.9666666666666667, 'ok': True, 'D_total': 1.4245000784285367e-05, 'D_mapped': 0.001111110090278089, 'D_unmapped': 0.0, 'D_non_bird': 0.0}\n"}
+,{"stream_name":"stdout","time":663.242908514,"data":"BirdNET sidecar elapsed: 2.2s\n"}
+,{"stream_name":"stdout","time":663.511727757,"data":"exp002 asset: /kaggle/input/datasets/pilkwang/birdclef26-sidecar-exp002-10s-weakaudio\n"}
+,{"stream_name":"stdout","time":663.511767782,"data":"competition data: /kaggle/input/competitions/birdclef-2026\n"}
+,{"stream_name":"stdout","time":663.511773707,"data":"[exp002 asset] root: /kaggle/input/datasets/pilkwang/birdclef26-sidecar-exp002-10s-weakaudio\n"}
+,{"stream_name":"stdout","time":663.511777985,"data":"[exp002 asset] experiment: exp002_pcen_convnext_10s_weakaudio\n"}
+,{"stream_name":"stdout","time":663.511782697,"data":"[exp002 asset] audio: {'sample_rate': 32000, 'context_seconds': 10.0, 'target_seconds': 5.0}\n"}
+,{"stream_name":"stdout","time":663.511785634,"data":"[exp002 asset] image_time: 384\n"}
+,{"stream_name":"stdout","time":663.511788161,"data":"[exp002 asset] gate_csv: /kaggle/input/datasets/pilkwang/birdclef26-sidecar-exp002-10s-weakaudio/exp002_oof_gate.csv\n"}
+,{"stream_name":"stdout","time":663.511790881,"data":"[exp002 asset] gate_exists: True\n"}
+,{"stream_name":"stdout","time":663.511793354,"data":"[exp002 asset] checkpoints: ['fold0.pt', 'fold1.pt', 'fold2.pt', 'fold3.pt', 'fold4.pt']\n"}
+,{"stream_name":"stdout","time":663.511795957,"data":"[exp002 asset] requested_folds: [0]\n"}
+,{"stream_name":"stdout","time":663.511798372,"data":"No test_soundscapes .ogg files found; public dry-run cannot execute exp002 inference. Anchor unchanged for this sidecar.\n"}
+,{"stream_name":"stdout","time":663.511801374,"data":"   mode  applicable  weight_cap  effective_weight   E   D  D_budget  anchor_topk  side_topk  tau  active_fraction  top3_overlap  top10_overlap    ok                                                                           skip_reason\n"}
+,{"stream_name":"stdout","time":663.511822536,"data":"dry_run       False       0.001               0.0 0.0 0.0    0.0005           10          5 0.65              0.0           1.0            1.0 False No test_soundscapes .ogg files found; public dry-run cannot execute exp002 inference.\n"}
+,{"stream_name":"stdout","time":663.511825889,"data":"exp002 sidecar elapsed: 0.0s\n"}
+,{"stream_name":"stdout","time":663.676995576,"data":"[tiny-hour-prior] built from 1478 rows; clip=1.0\n"}
+,{"stream_name":"stdout","time":663.677037066,"data":"[tiny-hour-prior] applied lambda=0.08: valid_rows=3, bins=[3, 0, 0, 0], mean_abs_delta=0.012971, max_abs_delta=0.018008\n"}
+,{"stream_name":"stdout","time":663.786941113,"data":"[fusfly1-temporal] applied alpha=0.3: valid_rows=3, mean_abs_delta=0.00000000, max_abs_delta=0.00000000\n"}
+,{"stream_name":"stdout","time":663.925972009,"data":"[hard-proto] dry-run row projection applied. submission_rows=3, proto_rows=240\n"}
+,{"stream_name":"stdout","time":663.926008488,"data":"[hard-proto] applied labels=['undtin1', 'magant1', '517063'] weight=0.6 rows=3 mean_abs_delta=0.13650472\n"}
+,{"stream_name":"stdout","time":664.116950035,"data":"{'rows': 3, 'cols': 235, 'class_cols': 234, 'min': 0.46666669845581055, 'max': 0.8666666746139526, 'sample_aligned': True}\n"}
+,{"stream_name":"stdout","time":664.134526711,"data":"{'final_D_vs_base_anchor': 0.0037986701354384422, 'final_top3_overlap_vs_base': 0.5555555555555555, 'final_top10_overlap_vs_base': 0.8666666666666666}\n"}
+,{"stream_name":"stdout","time":664.306285465,"data":"Reference EoS8 submission not provided; output check skipped.\n"}
+,{"stream_name":"stderr","time":670.096240159,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":670.096300018,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":670.340807613,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":670.340842165,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":671.219908782,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":671.727984225,"data":"[NbConvertApp] Writing 2777728 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":675.061030947,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":677.838257472,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":677.838310854,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":677.839906241,"data":"[NbConvertApp] Writing 1848357 bytes to __results__.html\n"}
+]

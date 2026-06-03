@@ -1,0 +1,59 @@
+[
+  {
+    "passes_gate": false,
+    "headline_delta_auc": 0.00011807447774736524,
+    "hard_label_wins": 0,
+    "hard_label_losses": 0,
+    "positive_grouped_slices": 4,
+    "negative_grouped_slices": 0,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.9972382048331415,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": 0.0,
+        "candidate": "experiment_screen_today/magant1_w060.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.9986244841815681,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": 0.0,
+        "candidate": "experiment_screen_today/magant1_w060.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.9804781832635858,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": 0.0,
+        "candidate": "experiment_screen_today/magant1_w060.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.9907356948228883,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": 0.00871934604904634,
+        "candidate": "experiment_screen_today/magant1_w060.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.9659516172146485,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": 0.0,
+        "candidate": "experiment_screen_today/magant1_w060.csv"
+      }
+    ],
+    "candidate": "experiment_screen_today/magant1_w060.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\reports\\experiment_screen_today\\magant1_w060.csv"
+  }
+]

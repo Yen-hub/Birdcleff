@@ -1,0 +1,24 @@
+{
+  "id": "luciayen/bc26-sed-soundscape-retrain-oof",
+  "title": "BC26 SED Soundscape Retrain OOF",
+  "code_file": "bc2026-sed-soundscape-retrain.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "birdclef-2026"
+  ],
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "tuckerarrants/birdclef-2026-waveform-cache",
+    "tuckerarrants/perch-v2-no-dft-onnx"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "birdclef-2026"
+  ],
+  "model_sources": []
+}

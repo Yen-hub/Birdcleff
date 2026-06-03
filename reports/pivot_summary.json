@@ -1,0 +1,37 @@
+{
+  "pivot_tracks": {
+    "sed_soundscape_retrain": {
+      "status": "running",
+      "kernel": "luciayen/bc26-sed-soundscape-retrain-oof",
+      "fix": "v2: enable_internet=true for timm HF weights",
+      "recipe": "Tucker BirdSED V2 + Perch distill, 5-fold soundscape GroupKFold, 10 epochs",
+      "next": "Download soundscape_oof_predictions.csv -> tools/screen_sed_retrain_oof.py gate"
+    },
+    "birdmae_fold0_probe": {
+      "status": "running",
+      "kernel": "luciayen/bc26-birdmae-fold0-probe",
+      "fix": "v3: rebuilt from HF notebook (fixed indentation + total_memory)",
+      "recipe": "Bird-MAE-Large ViT fold0, 4-epoch probe from HF SOTA recipe",
+      "next": "If stable, scale to 5-fold + soundscape inference branch"
+    },
+    "hard_taxa_proto_overlay": {
+      "status": "public_lb_plateau",
+      "note": "v4-v7 all 0.950; overlay applies but public insensitive",
+      "best_oof": "w0.60 PASS grouped gate; no public lift"
+    },
+    "hgnet_full_grid": {
+      "status": "running",
+      "kernel": "luciayen/bc26-hgnet-fulltrain-grid",
+      "next": "Slice OOF screen when complete; only pursue pseudo if hard-taxa wins"
+    },
+    "pseudo_sed_tight_v10": {
+      "status": "running",
+      "kernel": "luciayen/bc26-pseudo-sed-fine-tune v10",
+      "recipe": "3500 pseudo windows, 10% batch share, tight hard-only manifest (4197 rows)",
+      "dataset_version": "iter-r1 tight pack uploading",
+      "v9_baseline_auc": 0.7168,
+      "note": "v9 full disagreement hurt OOF; v10 is lighter recipe"
+    }
+  },
+  "closed": ["public_teacher standalone", "pseudo-SED v9/v10", "HGNet grid", "anchor post-proc / hard-proto weight sweeps (all public 0.950)"]
+}

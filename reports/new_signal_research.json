@@ -1,0 +1,42 @@
+{
+  "date": "2026-06-02",
+  "conclusion": "Public LB plateau at 0.950 is insensitive to anchor post-proc and hard-proto overlays. Next lift requires a new train-time model branch validated on grouped soundscape OOF before any submit.",
+  "closed_train_paths": [
+    "pseudo-SED v7-v10 (OOF 0.71-0.81, overfit on pseudo)",
+    "HGNet full-grid inference (-0.102 vs anchor)",
+    "13 external teacher ONNX screens (all gate fail)",
+    "public teacher standalone (LB 0.637)"
+  ],
+  "ranked_new_signals": [
+    {
+      "rank": 1,
+      "track": "tucker_sed_retrain_oof",
+      "why": "Proven Perch-distilled SED architecture (public 0.898+ discussion); we train our own folds with soundscape GroupKFold OOF export instead of reusing Tucker ONNX as a black-box sidecar.",
+      "kernel": "luciayen/bc26-sed-soundscape-retrain",
+      "status": "building",
+      "gate": "report_slice_oof on soundscape_oof_predictions.csv vs anchor"
+    },
+    {
+      "rank": 2,
+      "track": "bird_mae_large_finetune",
+      "why": "Top public HF solutions use Bird-MAE-Large ViT (302M, XCL SSL) + ASL + 5-fold; completely different representation from Perch+ProtoSSM anchor.",
+      "source": "https://huggingface.co/minalkharat12/birdclef-2026-solution",
+      "status": "queued",
+      "risk": "GPU/time heavy; needs HF hub access on Kaggle"
+    },
+    {
+      "rank": 3,
+      "track": "iter_pseudo_hard_taxa_only",
+      "why": "needless935 iter-pseudo Perch+SED reached ~0.934 LB; retry with tight hard-taxa disagreement manifest only, no 90k-row pseudo leak.",
+      "status": "deprioritized until rank-1 OOF returns",
+      "prior_failure": "pseudo-SED v9/v10 OOF collapse"
+    },
+    {
+      "rank": 4,
+      "track": "r0952_hybrid_sidecar_train",
+      "why": "G124-like EfficientNet sidecar + pseudo manifest already trained once (val loss 0.013); needs soundscape inference export for gate.",
+      "status": "backlog"
+    }
+  ],
+  "decision_filter": "No submit until grouped OOF gate passes on labeled soundscapes with hard-taxa wins and slice stability."
+}

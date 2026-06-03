@@ -1,0 +1,45 @@
+{
+  "sprint": "teacher_screen_iterative_r1",
+  "teacher_screen": {
+    "candidates": 13,
+    "gate_passes": 0,
+    "reports_dir": "reports/teacher_screen",
+    "top_by_composite": {
+      "name": "pcen_proto_fullgrid",
+      "path": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_protossm.csv",
+      "hard_wins": 1,
+      "hard_mean_delta": 0.00425,
+      "weak_slice_mean_delta": 0.0377,
+      "headline_delta_auc": -0.0038,
+      "hard_label_gains": {
+        "undtin1": 0.0112,
+        "magant1": 0.0076,
+        "517063": 0.0019,
+        "1491113": 0.0005
+      }
+    },
+    "external_teachers": "All failed gate; public teacher worst among externals on headline (-0.224)."
+  },
+  "iterative_r1_decision": {
+    "strategy": "proto_vs_sed_disagreement_full11k",
+    "rationale": "No external teacher beats anchor on hard taxa. ProtoSSM full grid beats rank anchor on undtin1/magant1/517063 and weak slices. Disagreement vs SED branch gives non-redundant supervision for SED fine-tune.",
+    "teacher": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_protossm.csv",
+    "reference": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_sed.csv",
+    "manifest": "reports/pseudo_sed/iterative_disagreement_full11k.csv",
+    "kaggle_pack": "reports/pseudo_sed/kaggle_pack_iterative_r1/pseudo_soft_targets.csv",
+    "rows": 90168,
+    "windows": 11526,
+    "hard_rows": 4198
+  },
+  "next_steps": [
+    "Dataset uploaded: luciayen/birdclef2026-pseudo-soft-targets-iter-r1",
+    "Kernel pushed v7: luciayen/bc26-pseudo-sed-fine-tune (RUNNING with iter-R1 pseudo pack)",
+    "After kernel completes: download SED preds, run report_slice_oof.py grouped gate",
+    "If gate passes: see anchor_inject_if_gate_passes.md"
+  ],
+  "gate_not_met_yet": [
+    "pseudo-SED retrain not started",
+    "no new SED ONNX",
+    "no submit"
+  ]
+}

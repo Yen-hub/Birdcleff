@@ -1,0 +1,128 @@
+[{"stream_name":"stderr","time":5.442431681,"data":"/usr/local/lib/python3.12/dist-packages/nbformat/__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":5.442478141,"data":"  validate(nb)\n"}
+,{"stream_name":"stderr","time":6.22927191,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.229312049,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.229317953,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.2293219539999996,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":6.828632658,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.828663725,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.8286845750000005,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.828689721,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":8.049877148,"data":"INSTALL /usr/bin/python3 -m pip install -q --upgrade torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu121\n"}
+,{"stream_name":"stdout","time":17.65859067,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 780.4/780.4 MB 2.4 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":17.860630063,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 780.4/780.4 MB 2.4 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":20.461213123,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.3/7.3 MB 102.2 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":20.663097586,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.3/7.3 MB 102.2 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":20.939460052,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 91.1 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":21.141417487,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 91.1 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":21.453410302,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 23.7/23.7 MB 73.8 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":21.655284218,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 23.7/23.7 MB 73.8 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":21.775866852,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 823.6/823.6 kB 47.1 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":21.97759353,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 823.6/823.6 kB 47.1 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":22.13318665,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.1/14.1 MB 105.0 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":22.335063055,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.1/14.1 MB 105.0 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":29.196210789,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 664.8/664.8 MB 2.8 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":29.398355494,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 664.8/664.8 MB 2.8 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":35.814176089,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 410.6/410.6 MB 4.5 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":36.01621015,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 410.6/410.6 MB 4.5 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":39.322229391,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 121.6/121.6 MB 6.4 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":39.526645501,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 121.6/121.6 MB 6.4 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":40.440107317,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 56.5/56.5 MB 35.1 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":40.641937932,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 56.5/56.5 MB 35.1 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":42.055403033,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 124.2/124.2 MB 15.4 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":42.2581459,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 124.2/124.2 MB 15.4 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":51.422340173,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 196.0/196.0 MB 1.4 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":51.62458725,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 196.0/196.0 MB 1.4 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":54.227807423,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 188.7/188.7 MB 9.9 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":54.429602543,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 188.7/188.7 MB 9.9 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":55.023838699,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 99.1/99.1 kB 8.4 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":55.22577142,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 99.1/99.1 kB 8.4 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":57.412273727,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 209.6/209.6 MB 8.9 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":57.611826988,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 209.6/209.6 MB 8.9 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":58.582156019,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 62.9 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":58.784197536,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 62.9 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":179.151813205,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 52.0/52.0 kB 2.6 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":179.358961974,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 52.0/52.0 kB 2.6 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":179.385688662,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.4/2.4 MB 45.1 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":179.587854495,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.4/2.4 MB 45.1 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":184.690563587,"data":"torch 2.5.1+cu121\n"}
+,{"stream_name":"stdout","time":184.690600373,"data":"cuda_available True\n"}
+,{"stream_name":"stdout","time":184.690606747,"data":"device Tesla P100-PCIE-16GB\n"}
+,{"stream_name":"stdout","time":184.871621605,"data":"python 3.12.12 (main, Oct 10 2025, 08:52:57) [GCC 11.4.0]\n"}
+,{"stream_name":"stdout","time":184.871654416,"data":"cwd /kaggle/working\n"}
+,{"stream_name":"stdout","time":184.871660345,"data":"wrote pseudo manifest True\n"}
+,{"stream_name":"stdout","time":187.966620774,"data":"wrote helper files True True\n"}
+,{"stream_name":"stdout","time":188.168382603,"data":"COMP_DIR /kaggle/input/competitions/birdclef-2026\n"}
+,{"stream_name":"stdout","time":188.168412969,"data":"ASSET_DIR /kaggle/input/birdclef-2026-r0952-train-assets\n"}
+,{"stream_name":"stdout","time":188.16842024,"data":"RUN /usr/bin/python3 train_pseudo_sidecar.py --sample-submission /kaggle/input/competitions/birdclef-2026/sample_submission.csv --train-csv /kaggle/input/competitions/birdclef-2026/train.csv --train-audio-dir /kaggle/input/competitions/birdclef-2026/train_audio --soundscape-dir /kaggle/input/competitions/birdclef-2026/train_soundscapes --pseudo-manifest /kaggle/input/birdclef-2026-r0952-train-assets/pseudo_manifest_run2.csv --init-checkpoint /kaggle/input/birdclef-2026-r0952-train-assets/init_checkpoint_run2.pth --output-dir /kaggle/working/out --target-fold 1 --epochs 5 --steps-per-epoch 360 --focal-batch-size 24 --pseudo-batch-size 8 --pseudo-loss-weight 0.15 --freeze-bn --freeze-stem --device cuda --num-workers 2\n"}
+,{"stream_name":"stdout","time":687.587986219,"data":"epoch=1 train=0.01233 focal=0.01325 pseudo=0.00712 val=0.01404\n"}
+,{"stream_name":"stdout","time":687.588033584,"data":"saved /kaggle/working/out/g124_like_fold1_pseudo_best.pth\n"}
+,{"stream_name":"stdout","time":687.804960152,"data":"epoch=1 train=0.01233 focal=0.01325 pseudo=0.00712 val=0.01404\n"}
+,{"stream_name":"stdout","time":687.805013671,"data":"saved /kaggle/working/out/g124_like_fold1_pseudo_best.pth\n"}
+,{"stream_name":"stdout","time":1116.281493141,"data":"epoch=2 train=0.01190 focal=0.01279 pseudo=0.00687 val=0.01342\n"}
+,{"stream_name":"stdout","time":1116.281531674,"data":"saved /kaggle/working/out/g124_like_fold1_pseudo_best.pth\n"}
+,{"stream_name":"stdout","time":1116.495482409,"data":"epoch=2 train=0.01190 focal=0.01279 pseudo=0.00687 val=0.01342\n"}
+,{"stream_name":"stdout","time":1116.495517373,"data":"saved /kaggle/working/out/g124_like_fold1_pseudo_best.pth\n"}
+,{"stream_name":"stdout","time":1538.496912389,"data":"epoch=3 train=0.01136 focal=0.01219 pseudo=0.00667 val=0.01371\n"}
+,{"stream_name":"stdout","time":1538.718716085,"data":"epoch=3 train=0.01136 focal=0.01219 pseudo=0.00667 val=0.01371\n"}
+,{"stream_name":"stdout","time":1958.699831906,"data":"epoch=4 train=0.01127 focal=0.01209 pseudo=0.00664 val=0.01351\n"}
+,{"stream_name":"stdout","time":1958.911180753,"data":"epoch=4 train=0.01127 focal=0.01209 pseudo=0.00664 val=0.01351\n"}
+,{"stream_name":"stdout","time":2368.905933313,"data":"epoch=5 train=0.01104 focal=0.01183 pseudo=0.00658 val=0.01316\n"}
+,{"stream_name":"stdout","time":2368.905985734,"data":"saved /kaggle/working/out/g124_like_fold1_pseudo_best.pth\n"}
+,{"stream_name":"stdout","time":2368.905993243,"data":"{\n"}
+,{"stream_name":"stdout","time":2368.905998897,"data":"  \"target_fold\": 1,\n"}
+,{"stream_name":"stdout","time":2368.906004024,"data":"  \"best_val_loss\": 0.01316327044905241,\n"}
+,{"stream_name":"stdout","time":2368.906008576,"data":"  \"labels\": 234,\n"}
+,{"stream_name":"stdout","time":2368.906013124,"data":"  \"focal_train_rows\": 28434,\n"}
+,{"stream_name":"stdout","time":2368.906017645,"data":"  \"focal_val_rows\": 7115,\n"}
+,{"stream_name":"stdout","time":2368.906022144,"data":"  \"pseudo_train_rows\": 246,\n"}
+,{"stream_name":"stdout","time":2368.906031637,"data":"  \"pseudo_val_rows\": 26,\n"}
+,{"stream_name":"stdout","time":2368.906035004,"data":"  \"pseudo_loss_weight\": 0.15,\n"}
+,{"stream_name":"stdout","time":2368.906037965,"data":"  \"freeze_bn\": true,\n"}
+,{"stream_name":"stdout","time":2368.906040999,"data":"  \"freeze_stem\": true,\n"}
+,{"stream_name":"stdout","time":2368.906044022,"data":"  \"best_checkpoint\": \"/kaggle/working/out/g124_like_fold1_pseudo_best.pth\"\n"}
+,{"stream_name":"stdout","time":2368.906047172,"data":"}\n"}
+,{"stream_name":"stdout","time":2369.111514411,"data":"epoch=5 train=0.01104 focal=0.01183 pseudo=0.00658 val=0.01316\n"}
+,{"stream_name":"stdout","time":2369.11154385,"data":"saved /kaggle/working/out/g124_like_fold1_pseudo_best.pth\n"}
+,{"stream_name":"stdout","time":2369.111553693,"data":"{\n"}
+,{"stream_name":"stdout","time":2369.11155696,"data":"  \"target_fold\": 1,\n"}
+,{"stream_name":"stdout","time":2369.111560458,"data":"  \"best_val_loss\": 0.01316327044905241,\n"}
+,{"stream_name":"stdout","time":2369.111563599,"data":"  \"labels\": 234,\n"}
+,{"stream_name":"stdout","time":2369.111566655,"data":"  \"focal_train_rows\": 28434,\n"}
+,{"stream_name":"stdout","time":2369.111569694,"data":"  \"focal_val_rows\": 7115,\n"}
+,{"stream_name":"stdout","time":2369.111572684,"data":"  \"pseudo_train_rows\": 246,\n"}
+,{"stream_name":"stdout","time":2369.111575659,"data":"  \"pseudo_val_rows\": 26,\n"}
+,{"stream_name":"stdout","time":2369.111578616,"data":"  \"pseudo_loss_weight\": 0.15,\n"}
+,{"stream_name":"stdout","time":2369.111581631,"data":"  \"freeze_bn\": true,\n"}
+,{"stream_name":"stdout","time":2369.111584564,"data":"  \"freeze_stem\": true,\n"}
+,{"stream_name":"stdout","time":2369.111587623,"data":"  \"best_checkpoint\": \"/kaggle/working/out/g124_like_fold1_pseudo_best.pth\"\n"}
+,{"stream_name":"stdout","time":2369.111601321,"data":"}\n"}
+,{"stream_name":"stdout","time":2370.63264329,"data":"epoch,train_loss,train_focal_loss,train_pseudo_loss,val_loss\n"}
+,{"stream_name":"stdout","time":2370.63267683,"data":"1,0.012330170013269203,0.013249855959374043,0.007118613958462245,0.014040612860020094\n"}
+,{"stream_name":"stdout","time":2370.63268033,"data":"2,0.011901641291721414,0.012789574997603066,0.006870014543852045,0.013424835904491677\n"}
+,{"stream_name":"stdout","time":2370.632683175,"data":"3,0.011359476474010283,0.01218740059218059,0.006667903852131632,0.013710339737687415\n"}
+,{"stream_name":"stdout","time":2370.632685924,"data":"4,0.011272383271716535,0.012089380990558615,0.006642727429021357,0.013511221962786901\n"}
+,{"stream_name":"stdout","time":2370.632688582,"data":"5,0.011041307319990463,0.011828008526936173,0.0065833316061697485,0.01316327044905241\n"}
+,{"stream_name":"stdout","time":2370.632692096,"data":"\n"}
+,{"stream_name":"stdout","time":2370.632713146,"data":"{\n"}
+,{"stream_name":"stdout","time":2370.632717603,"data":"  \"target_fold\": 1,\n"}
+,{"stream_name":"stdout","time":2370.632721844,"data":"  \"best_val_loss\": 0.01316327044905241,\n"}
+,{"stream_name":"stdout","time":2370.63272583,"data":"  \"labels\": 234,\n"}
+,{"stream_name":"stdout","time":2370.632730308,"data":"  \"focal_train_rows\": 28434,\n"}
+,{"stream_name":"stdout","time":2370.632734634,"data":"  \"focal_val_rows\": 7115,\n"}
+,{"stream_name":"stdout","time":2370.632738262,"data":"  \"pseudo_train_rows\": 246,\n"}
+,{"stream_name":"stdout","time":2370.632741903,"data":"  \"pseudo_val_rows\": 26,\n"}
+,{"stream_name":"stdout","time":2370.632745414,"data":"  \"pseudo_loss_weight\": 0.15,\n"}
+,{"stream_name":"stdout","time":2370.63274901,"data":"  \"freeze_bn\": true,\n"}
+,{"stream_name":"stdout","time":2370.632752476,"data":"  \"freeze_stem\": true,\n"}
+,{"stream_name":"stdout","time":2370.63275613,"data":"  \"best_checkpoint\": \"/kaggle/working/out/g124_like_fold1_pseudo_best.pth\"\n"}
+,{"stream_name":"stdout","time":2370.632766388,"data":"}\n"}
+,{"stream_name":"stderr","time":2373.570500304,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2373.570542474,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2373.726293032,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2373.726319234,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2374.535078895,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2374.839609333,"data":"[NbConvertApp] Writing 94150 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2377.244737513,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2378.088760456,"data":"[NbConvertApp] Writing 409976 bytes to __results__.html\n"}
+]

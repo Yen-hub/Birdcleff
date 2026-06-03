@@ -1,0 +1,42 @@
+{
+  "date": "2026-06-02",
+  "oof_screen": "reports/experiment_screen_today/screen_summary.json",
+  "submitted_today": [
+    {
+      "kernel_version": 5,
+      "message": "Hard-proto w0.60 all3 OOF-gated dry-run projection",
+      "knobs": {"HARD_PROTO_WEIGHT": 0.60, "labels": ["undtin1", "magant1", "517063"]},
+      "oof_delta_auc": 0.000351,
+      "gate": "PASS",
+      "log_delta": 0.133,
+      "status": "PENDING"
+    },
+    {
+      "kernel_version": 6,
+      "message": "Hard-proto w0.55 all3 OOF-gated dry-run projection",
+      "knobs": {"HARD_PROTO_WEIGHT": 0.55},
+      "oof_delta_auc": 0.000343,
+      "gate": "PASS",
+      "log_delta": 0.125,
+      "status": "PENDING"
+    },
+    {
+      "kernel_version": 7,
+      "message": "Hard-proto w0.60 no hour-prior overlay stack",
+      "knobs": {"HARD_PROTO_WEIGHT": 0.60, "TINY_HOUR_PRIOR_LAMBDA": 0.0},
+      "oof_delta_auc": 0.000351,
+      "gate": "PASS",
+      "log_delta": 0.133,
+      "status": "PENDING"
+    }
+  ],
+  "already_scored_today": [
+    {"message": "Hard-proto v4 w0.40", "public_lb": 0.950},
+    {"message": "Hard-proto v3 w0.40 (overlay skipped)", "public_lb": 0.950}
+  ],
+  "tools_added": [
+    "tools/screen_experiments_today.py",
+    "tools/set_anchor_experiment_knobs.py",
+    "tools/run_experiment_submit.py"
+  ]
+}

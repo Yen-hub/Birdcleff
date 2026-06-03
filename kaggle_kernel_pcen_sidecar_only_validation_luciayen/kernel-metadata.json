@@ -1,0 +1,24 @@
+{
+  "id": "luciayen/bc26-pcen-sidecar-only-validation",
+  "title": "BC26 PCEN Sidecar Only Validation",
+  "code_file": "pcen_sidecar_fulltrain_validation.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "pilkwang/birdclef26-sidecar-exp002-10s-weakaudio"
+  ],
+  "kernel_sources": [
+    "packagemanager/pm-120423511-at-05-26-2026-22-55-52"
+  ],
+  "competition_sources": [
+    "birdclef-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:c370a5ff133d162d17c2dca332b50f3e85c0b0ed1471ee18e98e3009eee80b08",
+  "machine_shape": "None"
+}

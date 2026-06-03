@@ -1,0 +1,30 @@
+{
+  "id": "matrixamp/birdclef2026-yuriy-improved-ensemble",
+  "id_no": 115059777,
+  "title": "BirdCLEF2026 Yuriy Improved Ensemble",
+  "code_file": "birdclef2026-yuriy-improved-ensemble.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "jaejohn/perch-meta",
+    "yuriygreben/perch-meta"
+  ],
+  "kernel_sources": [
+    "ashok205/tf-wheels",
+    "ttahara/birdclef-2026-download-wheels",
+    "ttahara/birdclef-2026-hgnetv2-b0-baseline-training"
+  ],
+  "competition_sources": [
+    "birdclef-2026"
+  ],
+  "model_sources": [
+    "google/bird-vocalization-classifier/TensorFlow2/perch_v2_cpu/1"
+  ],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:c370a5ff133d162d17c2dca332b50f3e85c0b0ed1471ee18e98e3009eee80b08",
+  "machine_shape": "None"
+}

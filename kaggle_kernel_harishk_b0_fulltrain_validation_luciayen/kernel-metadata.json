@@ -1,0 +1,22 @@
+{
+  "id": "luciayen/bc26-harishk-b0-fulltrain-validation",
+  "title": "BC26 Harishk B0 FullTrain Validation",
+  "code_file": "harishk_b0_fulltrain_validation.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "harishk2209/birdclef2026-sed-b0-5fold"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "birdclef-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:c370a5ff133d162d17c2dca332b50f3e85c0b0ed1471ee18e98e3009eee80b08",
+  "machine_shape": "None"
+}

@@ -1,0 +1,743 @@
+[
+  {
+    "passes_gate": false,
+    "headline_delta_auc": -0.5929865582785475,
+    "hard_label_wins": 0,
+    "hard_label_losses": 5,
+    "positive_grouped_slices": 2,
+    "negative_grouped_slices": 64,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.28939393939393937,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": -0.7078442654392021,
+        "candidate": "harishk_b0_val_output_v3/harishk_b0_fulltrain_predictions.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.4084135717560752,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": -0.590210912425493,
+        "candidate": "harishk_b0_val_output_v3/harishk_b0_fulltrain_predictions.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.6622943196988106,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": -0.31818386356477524,
+        "candidate": "harishk_b0_val_output_v3/harishk_b0_fulltrain_predictions.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.7915531335149864,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": -0.19046321525885557,
+        "candidate": "harishk_b0_val_output_v3/harishk_b0_fulltrain_predictions.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.4328053996257685,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": -0.5331462175888799,
+        "candidate": "harishk_b0_val_output_v3/harishk_b0_fulltrain_predictions.csv"
+      }
+    ],
+    "candidate": "harishk_b0_val_output_v3/harishk_b0_fulltrain_predictions.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\harishk_b0_val_output_v3\\harishk_b0_fulltrain_predictions.csv"
+  },
+  {
+    "passes_gate": false,
+    "headline_delta_auc": -0.5999520465551551,
+    "hard_label_wins": 0,
+    "hard_label_losses": 5,
+    "positive_grouped_slices": 1,
+    "negative_grouped_slices": 65,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.37107786728039893,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": -0.6261603375527426,
+        "candidate": "harishk_b0_val_output/harishk_b0_fulltrain_predictions.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.41196698762035766,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": -0.5866574965612105,
+        "candidate": "harishk_b0_val_output/harishk_b0_fulltrain_predictions.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.6616418425355113,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": -0.31883634072807454,
+        "candidate": "harishk_b0_val_output/harishk_b0_fulltrain_predictions.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.8656675749318801,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": -0.11634877384196185,
+        "candidate": "harishk_b0_val_output/harishk_b0_fulltrain_predictions.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.4584669874365143,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": -0.5074846297781341,
+        "candidate": "harishk_b0_val_output/harishk_b0_fulltrain_predictions.csv"
+      }
+    ],
+    "candidate": "harishk_b0_val_output/harishk_b0_fulltrain_predictions.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\harishk_b0_val_output\\harishk_b0_fulltrain_predictions.csv"
+  },
+  {
+    "passes_gate": false,
+    "headline_delta_auc": -0.10165717498655691,
+    "hard_label_wins": 0,
+    "hard_label_losses": 5,
+    "positive_grouped_slices": 1,
+    "negative_grouped_slices": 66,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.9324319140774837,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": -0.0648062907556578,
+        "candidate": "kaggle_kernel_hgnet_fulltrain_validation_luciayen_output_v2/hgnet_fulltrain_predictions.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.5082530949105915,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": -0.4903713892709767,
+        "candidate": "kaggle_kernel_hgnet_fulltrain_validation_luciayen_output_v2/hgnet_fulltrain_predictions.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.8826966056188034,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": -0.09778157764478246,
+        "candidate": "kaggle_kernel_hgnet_fulltrain_validation_luciayen_output_v2/hgnet_fulltrain_predictions.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.9152588555858311,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": -0.06675749318801083,
+        "candidate": "kaggle_kernel_hgnet_fulltrain_validation_luciayen_output_v2/hgnet_fulltrain_predictions.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.8667802726543705,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": -0.09917134456027799,
+        "candidate": "kaggle_kernel_hgnet_fulltrain_validation_luciayen_output_v2/hgnet_fulltrain_predictions.csv"
+      }
+    ],
+    "candidate": "kaggle_kernel_hgnet_fulltrain_validation_luciayen_output_v2/hgnet_fulltrain_predictions.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\kaggle_kernel_hgnet_fulltrain_validation_luciayen_output_v2\\hgnet_fulltrain_predictions.csv"
+  },
+  {
+    "passes_gate": false,
+    "headline_delta_auc": -0.47359272497385585,
+    "hard_label_wins": 0,
+    "hard_label_losses": 5,
+    "positive_grouped_slices": 1,
+    "negative_grouped_slices": 66,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.26833525124664365,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": -0.7289029535864979,
+        "candidate": "minerva_brigli_val_output/minerva_brigli_fulltrain_predictions.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.4540348464007336,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": -0.5445896377808346,
+        "candidate": "minerva_brigli_val_output/minerva_brigli_fulltrain_predictions.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.42716254931077413,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": -0.5533156339528117,
+        "candidate": "minerva_brigli_val_output/minerva_brigli_fulltrain_predictions.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.8986376021798365,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": -0.08337874659400546,
+        "candidate": "minerva_brigli_val_output/minerva_brigli_fulltrain_predictions.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.3448609997326918,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": -0.6210906174819567,
+        "candidate": "minerva_brigli_val_output/minerva_brigli_fulltrain_predictions.csv"
+      }
+    ],
+    "candidate": "minerva_brigli_val_output/minerva_brigli_fulltrain_predictions.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\minerva_brigli_val_output\\minerva_brigli_fulltrain_predictions.csv"
+  },
+  {
+    "passes_gate": false,
+    "headline_delta_auc": -0.4871202773324579,
+    "hard_label_wins": 0,
+    "hard_label_losses": 5,
+    "positive_grouped_slices": 1,
+    "negative_grouped_slices": 66,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.27184503260452625,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": -0.7253931722286153,
+        "candidate": "minerva_brigli_val_output/minerva_b0_fulltrain_predictions.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.312585969738652,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": -0.6860385144429162,
+        "candidate": "minerva_brigli_val_output/minerva_b0_fulltrain_predictions.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.4296074637387691,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": -0.5508707195248167,
+        "candidate": "minerva_brigli_val_output/minerva_b0_fulltrain_predictions.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.9046321525885559,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": -0.07738419618528602,
+        "candidate": "minerva_brigli_val_output/minerva_b0_fulltrain_predictions.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.34826917936380647,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": -0.6176824378508421,
+        "candidate": "minerva_brigli_val_output/minerva_b0_fulltrain_predictions.csv"
+      }
+    ],
+    "candidate": "minerva_brigli_val_output/minerva_b0_fulltrain_predictions.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\minerva_brigli_val_output\\minerva_b0_fulltrain_predictions.csv"
+  },
+  {
+    "passes_gate": false,
+    "headline_delta_auc": -0.49516614986801333,
+    "hard_label_wins": 0,
+    "hard_label_losses": 5,
+    "positive_grouped_slices": 1,
+    "negative_grouped_slices": 66,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.3034906022247794,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": -0.6937476026083621,
+        "candidate": "minerva_brigli_val_output/brigli_b2_fulltrain_predictions.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.9488766620816139,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": -0.04974782209995421,
+        "candidate": "minerva_brigli_val_output/brigli_b2_fulltrain_predictions.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.5347837825676102,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": -0.44569440069597566,
+        "candidate": "minerva_brigli_val_output/brigli_b2_fulltrain_predictions.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.8697547683923705,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": -0.11226158038147138,
+        "candidate": "minerva_brigli_val_output/brigli_b2_fulltrain_predictions.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.48352713178294576,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": -0.48242448543170274,
+        "candidate": "minerva_brigli_val_output/brigli_b2_fulltrain_predictions.csv"
+      }
+    ],
+    "candidate": "minerva_brigli_val_output/brigli_b2_fulltrain_predictions.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\minerva_brigli_val_output\\brigli_b2_fulltrain_predictions.csv"
+  },
+  {
+    "passes_gate": false,
+    "headline_delta_auc": -0.34446988058983863,
+    "hard_label_wins": 0,
+    "hard_label_losses": 5,
+    "positive_grouped_slices": 1,
+    "negative_grouped_slices": 66,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.5884925201380897,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": -0.4087456846950518,
+        "candidate": "abhiiiish_openvino_val_output/abhiiiish_openvino_fulltrain_predictions.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.6376662081613939,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": -0.3609582760201743,
+        "candidate": "abhiiiish_openvino_val_output/abhiiiish_openvino_fulltrain_predictions.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.7305194318198863,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": -0.2499587514436995,
+        "candidate": "abhiiiish_openvino_val_output/abhiiiish_openvino_fulltrain_predictions.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.8182561307901908,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": -0.16376021798365115,
+        "candidate": "abhiiiish_openvino_val_output/abhiiiish_openvino_fulltrain_predictions.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.5356856455493184,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": -0.4302659716653301,
+        "candidate": "abhiiiish_openvino_val_output/abhiiiish_openvino_fulltrain_predictions.csv"
+      }
+    ],
+    "candidate": "abhiiiish_openvino_val_output/abhiiiish_openvino_fulltrain_predictions.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\abhiiiish_openvino_val_output\\abhiiiish_openvino_fulltrain_predictions.csv"
+  },
+  {
+    "passes_gate": false,
+    "headline_delta_auc": -0.4877104278900679,
+    "hard_label_wins": 0,
+    "hard_label_losses": 5,
+    "positive_grouped_slices": 1,
+    "negative_grouped_slices": 67,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.546240889911776,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": -0.4509973149213655,
+        "candidate": "lixin_v27_val_output/lixin_v27_fulltrain_predictions.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.2407152682255846,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": -0.7579092159559835,
+        "candidate": "lixin_v27_val_output/lixin_v27_fulltrain_predictions.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.41580044698435553,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": -0.5646777362792303,
+        "candidate": "lixin_v27_val_output/lixin_v27_fulltrain_predictions.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.1343324250681199,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": -0.847683923705722,
+        "candidate": "lixin_v27_val_output/lixin_v27_fulltrain_predictions.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.492816091954023,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": -0.4731355252606255,
+        "candidate": "lixin_v27_val_output/lixin_v27_fulltrain_predictions.csv"
+      }
+    ],
+    "candidate": "lixin_v27_val_output/lixin_v27_fulltrain_predictions.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\lixin_v27_val_output\\lixin_v27_fulltrain_predictions.csv"
+  },
+  {
+    "passes_gate": false,
+    "headline_delta_auc": -0.29214430862227403,
+    "hard_label_wins": 0,
+    "hard_label_losses": 5,
+    "positive_grouped_slices": 3,
+    "negative_grouped_slices": 62,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.4969505178365938,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": -0.5002876869965478,
+        "candidate": "teddy_perch_distilled_val_output/teddy_perch_distilled_fulltrain_predictions.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.9157496561210454,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": -0.08287482806052271,
+        "candidate": "teddy_perch_distilled_val_output/teddy_perch_distilled_fulltrain_predictions.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.7753228636997705,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": -0.20515531956381527,
+        "candidate": "teddy_perch_distilled_val_output/teddy_perch_distilled_fulltrain_predictions.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.9452316076294278,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": -0.0367847411444141,
+        "candidate": "teddy_perch_distilled_val_output/teddy_perch_distilled_fulltrain_predictions.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.6226276396685378,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": -0.34332397754611066,
+        "candidate": "teddy_perch_distilled_val_output/teddy_perch_distilled_fulltrain_predictions.csv"
+      }
+    ],
+    "candidate": "teddy_perch_distilled_val_output/teddy_perch_distilled_fulltrain_predictions.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\teddy_perch_distilled_val_output\\teddy_perch_distilled_fulltrain_predictions.csv"
+  },
+  {
+    "passes_gate": false,
+    "headline_delta_auc": -0.22371063958101634,
+    "hard_label_wins": 0,
+    "hard_label_losses": 5,
+    "positive_grouped_slices": 3,
+    "negative_grouped_slices": 64,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.6981012658227848,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": -0.29913693901035676,
+        "candidate": "public_teacher_val_output/public_teacher_fulltrain_predictions.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.9699679046309032,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": -0.028656579550664918,
+        "candidate": "public_teacher_val_output/public_teacher_fulltrain_predictions.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.7448364307249247,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": -0.23564175253866115,
+        "candidate": "public_teacher_val_output/public_teacher_fulltrain_predictions.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.6337874659400545,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": -0.3482288828337874,
+        "candidate": "public_teacher_val_output/public_teacher_fulltrain_predictions.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.7542101042502005,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": -0.211741512964448,
+        "candidate": "public_teacher_val_output/public_teacher_fulltrain_predictions.csv"
+      }
+    ],
+    "candidate": "public_teacher_val_output/public_teacher_fulltrain_predictions.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\public_teacher_val_output\\public_teacher_fulltrain_predictions.csv"
+  },
+  {
+    "passes_gate": false,
+    "headline_delta_auc": -0.22371063958101634,
+    "hard_label_wins": 0,
+    "hard_label_losses": 5,
+    "positive_grouped_slices": 3,
+    "negative_grouped_slices": 64,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.6981012658227848,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": -0.29913693901035676,
+        "candidate": "public_teacher_grid_output/public_teacher_fulltrain_grid_predictions.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.9699679046309032,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": -0.028656579550664918,
+        "candidate": "public_teacher_grid_output/public_teacher_fulltrain_grid_predictions.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.7448364307249247,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": -0.23564175253866115,
+        "candidate": "public_teacher_grid_output/public_teacher_fulltrain_grid_predictions.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.6337874659400545,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": -0.3482288828337874,
+        "candidate": "public_teacher_grid_output/public_teacher_fulltrain_grid_predictions.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.7542101042502005,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": -0.211741512964448,
+        "candidate": "public_teacher_grid_output/public_teacher_fulltrain_grid_predictions.csv"
+      }
+    ],
+    "candidate": "public_teacher_grid_output/public_teacher_fulltrain_grid_predictions.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\data\\external\\public_teacher_grid_output\\public_teacher_fulltrain_grid_predictions.csv"
+  },
+  {
+    "passes_gate": false,
+    "headline_delta_auc": -0.00025330918551769166,
+    "hard_label_wins": 0,
+    "hard_label_losses": 0,
+    "positive_grouped_slices": 3,
+    "negative_grouped_slices": 18,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.9961258151131569,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": -0.0011123897199846189,
+        "candidate": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_sed.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.9986244841815681,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": 0.0,
+        "candidate": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_sed.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.979165729199478,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": -0.0013124540641078486,
+        "candidate": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_sed.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.9809264305177112,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": -0.0010899182561306953,
+        "candidate": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_sed.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.9619419941192194,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": -0.004009623095429071,
+        "candidate": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_sed.csv"
+      }
+    ],
+    "candidate": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_sed.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1\\submission_sed.csv"
+  },
+  {
+    "passes_gate": false,
+    "headline_delta_auc": -0.0037741735199799953,
+    "hard_label_wins": 1,
+    "hard_label_losses": 0,
+    "positive_grouped_slices": 26,
+    "negative_grouped_slices": 29,
+    "hard_labels": [
+      {
+        "label": "1491113",
+        "auc_cand": 0.9977176831607212,
+        "positives_cand": 79,
+        "auc_anchor": 0.9972382048331415,
+        "positives_anchor": 79,
+        "delta_auc": 0.00047947832757966324,
+        "candidate": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_protossm.csv"
+      },
+      {
+        "label": "25073",
+        "auc_cand": 0.9986244841815681,
+        "positives_cand": 12,
+        "auc_anchor": 0.9986244841815681,
+        "positives_anchor": 12,
+        "delta_auc": 0.0,
+        "candidate": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_protossm.csv"
+      },
+      {
+        "label": "517063",
+        "auc_cand": 0.9823981160659377,
+        "positives_cand": 313,
+        "auc_anchor": 0.9804781832635858,
+        "positives_anchor": 313,
+        "delta_auc": 0.0019199328023519202,
+        "candidate": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_protossm.csv"
+      },
+      {
+        "label": "magant1",
+        "auc_cand": 0.9896457765667575,
+        "positives_cand": 5,
+        "auc_anchor": 0.9820163487738419,
+        "positives_anchor": 5,
+        "delta_auc": 0.007629427792915533,
+        "candidate": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_protossm.csv"
+      },
+      {
+        "label": "undtin1",
+        "auc_cand": 0.9771785618818498,
+        "positives_cand": 43,
+        "auc_anchor": 0.9659516172146485,
+        "positives_anchor": 43,
+        "delta_auc": 0.01122694466720131,
+        "candidate": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_protossm.csv"
+      }
+    ],
+    "candidate": "kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1/submission_protossm.csv",
+    "path": "C:\\Users\\lucia\\Downloads\\BirdClef\\kaggle_kernel_pcen_fulltrain_validation_luciayen_output_v1\\submission_protossm.csv"
+  }
+]

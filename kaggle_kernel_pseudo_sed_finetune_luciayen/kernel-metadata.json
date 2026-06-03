@@ -1,0 +1,21 @@
+{
+  "id": "luciayen/bc26-pseudo-sed-fine-tune",
+  "title": "BC26 Pseudo SED Fine Tune",
+  "code_file": "bc2026-pseudo-sed-finetune.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": ["birdclef-2026"],
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "luciayen/birdclef2026-pseudo-soft-targets-iter-r1",
+    "tuckerarrants/birdclef-2026-waveform-cache",
+    "tuckerarrants/perch-v2-no-dft-onnx"
+  ],
+  "kernel_sources": [],
+  "competition_sources": ["birdclef-2026"],
+  "model_sources": []
+}

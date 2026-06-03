@@ -1,0 +1,64 @@
+[
+  {
+    "name": "w055_all3",
+    "labels": "undtin1,magant1,517063",
+    "weight": 0.55,
+    "passes_gate": true,
+    "delta_auc": 0.00034270155547511116,
+    "negative_slices": 1,
+    "hard_deltas": {
+      "517063": 0.0041,
+      "magant1": 0.0087,
+      "undtin1": 0.0129
+    }
+  },
+  {
+    "name": "magant1_w060",
+    "labels": "magant1",
+    "weight": 0.6,
+    "passes_gate": false,
+    "delta_auc": 0.00011807447774736524,
+    "negative_slices": 0,
+    "hard_deltas": {
+      "magant1": 0.0087
+    }
+  },
+  {
+    "name": "w050_mag517",
+    "labels": "magant1,517063",
+    "weight": 0.5,
+    "passes_gate": false,
+    "delta_auc": 0.0001697060766358005,
+    "negative_slices": 1,
+    "hard_deltas": {
+      "517063": 0.004,
+      "magant1": 0.009
+    }
+  },
+  {
+    "name": "w060_all3",
+    "labels": "undtin1,magant1,517063",
+    "weight": 0.6,
+    "passes_gate": true,
+    "delta_auc": 0.0003505552843835469,
+    "negative_slices": 1,
+    "hard_deltas": {
+      "517063": 0.0041,
+      "magant1": 0.0087,
+      "undtin1": 0.0134
+    }
+  },
+  {
+    "name": "w040_all3",
+    "labels": "undtin1,magant1,517063",
+    "weight": 0.4,
+    "passes_gate": true,
+    "delta_auc": 0.00030668063042216254,
+    "negative_slices": 1,
+    "hard_deltas": {
+      "517063": 0.0037,
+      "magant1": 0.0084,
+      "undtin1": 0.0111
+    }
+  }
+]

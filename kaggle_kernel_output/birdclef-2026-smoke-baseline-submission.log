@@ -1,0 +1,32 @@
+[{"stream_name":"stderr","time":16.175977887,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":16.176043134,"data":"  File \"/kaggle/src/script.py\", line 152, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":16.176212921,"data":"    main()\n"}
+,{"stream_name":"stderr","time":16.176222056,"data":"  File \"/usr/local/lib/python3.12/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n"}
+,{"stream_name":"stderr","time":16.177008466,"data":"    return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":16.17719547,"data":"           ^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":16.177212611,"data":"  File \"/kaggle/src/script.py\", line 120, in main\n"}
+,{"stream_name":"stderr","time":16.177383909,"data":"    sample = pd.read_csv(DATA_DIR / \"sample_submission.csv\")\n"}
+,{"stream_name":"stderr","time":16.177525323,"data":"             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":16.177599122,"data":"  File \"/usr/local/lib/python3.12/dist-packages/pandas/io/parsers/readers.py\", line 1026, in read_csv\n"}
+,{"stream_name":"stderr","time":16.179614943,"data":"    return _read(filepath_or_buffer, kwds)\n"}
+,{"stream_name":"stderr","time":16.179643637,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":16.179649363,"data":"  File \"/usr/local/lib/python3.12/dist-packages/pandas/io/parsers/readers.py\", line 620, in _read\n"}
+,{"stream_name":"stderr","time":16.180007877,"data":"    parser = TextFileReader(filepath_or_buffer, **kwds)\n"}
+,{"stream_name":"stderr","time":16.180042733,"data":"             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":16.180123382,"data":"  File \"/usr/local/lib/python3.12/dist-packages/pandas/io/parsers/readers.py\", line 1620, in __init__\n"}
+,{"stream_name":"stderr","time":16.180615516,"data":"    self._engine = self._make_engine(f, self.engine)\n"}
+,{"stream_name":"stderr","time":16.180656021,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":16.18067109,"data":"  File \"/usr/local/lib/python3.12/dist-packages/pandas/io/parsers/readers.py\", line 1880, in _make_engine\n"}
+,{"stream_name":"stderr","time":16.181249915,"data":"    self.handles = get_handle(\n"}
+,{"stream_name":"stderr","time":16.181268805,"data":"                   ^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":16.181273138,"data":"  File \"/usr/local/lib/python3.12/dist-packages/pandas/io/common.py\", line 873, in get_handle\n"}
+,{"stream_name":"stderr","time":16.183485713,"data":"    handle = open(\n"}
+,{"stream_name":"stderr","time":16.183519877,"data":"             ^^^^^\n"}
+,{"stream_name":"stderr","time":16.183525866,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/input/birdclef-2026/sample_submission.csv'\n"}
+,{"stream_name":"stderr","time":20.142650567,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":20.142705136,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":20.536159591,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":20.536194965,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":21.504530343,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":23.554190444,"data":"[NbConvertApp] Writing 300864 bytes to __results__.html\n"}
+]

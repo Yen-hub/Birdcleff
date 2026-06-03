@@ -1,0 +1,27 @@
+{
+  "id": "aminmahmoudalifayed/birdclef-2026",
+  "id_no": 111900456,
+  "title": "\ud83e\udd9c BirdCLEF+ 2026",
+  "code_file": "birdclef-2026.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "",
+    "seshurajup/birdclef-2020-2025-all-training-npy",
+    "kozistr/pytorch-image-models"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "birdclef-2026"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:9fa0da194fad2241d3f01a80581cbecbd3a258b4d1b695e2cbbbc62a0fd205ac",
+  "machine_shape": "NvidiaTeslaT4"
+}
