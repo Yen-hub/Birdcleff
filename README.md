@@ -1,7 +1,9 @@
 # BirdCLEF+ 2026
 
-Kaggle [BirdCLEF+ 2026](https://www.kaggle.com/competitions/birdclef-2026) solution development for user **luciayen**.
+Kaggle [BirdCLEF+ 2026](https://www.kaggle.com/competitions/birdclef-2026) solution development.
 
+**GitHub:** [Yen-hub/Birdcleff](https://github.com/Yen-hub/Birdcleff)  
+**Kaggle user:** `luciayen`  
 **Best public LB:** 0.950 (macro ROC-AUC)  
 **Production kernel:** `luciayen/bc26-0950-proto55-pcen-2class`
 
